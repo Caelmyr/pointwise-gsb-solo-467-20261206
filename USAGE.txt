@@ -1,0 +1,9 @@
+Cushion Run
+
+Start python3 -m http.server 8000 from this folder and open http://127.0.0.1:8000 in a browser. Choose a launcher, click Launch, and step by 1/8 beat or finish this run. The dot shows the puck, the ring marks the dock, and the log records the actual touched cushions.
+
+The end ticket shows the original start, finish, time and number of touched pads. The separate contact CSV includes the actual side, clock and outgoing velocity, which the ticket omits.
+
+Save run and Open run preserve the chosen launcher and actual step history for resuming at the same clock. Reset begins a fresh run with the current launcher.
+
+Run the tests with node --test.
