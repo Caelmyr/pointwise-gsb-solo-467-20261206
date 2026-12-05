@@ -1,0 +1,44 @@
+{
+  "kind": "original-archive-stop-resume-continue",
+  "code": "ash",
+  "label": "ash-one-cell-before-corner",
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "stopAfterSteps": 7,
+  "stepTicks": [
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42
+  ],
+  "stopTick": 42,
+  "stopMode": "moving",
+  "saveFile": "records/original/ash/ash-one-cell-before-corner.save.json",
+  "saveSha256": "ab5eff50efd2b9c422750d92e66d935c0b4aa9753af5126af937f64f10cbb2d0",
+  "reopenedStateDeepEqual": true,
+  "reopenedHitsIdentical": true,
+  "contactsAtStop": [],
+  "continuedToFinish": true,
+  "continuedFinal": {
+    "tick": 48,
+    "x": 8,
+    "y": 4,
+    "vx": -6,
+    "vy": -3,
+    "padIncidences": 2,
+    "contactMoments": 1,
+    "contacts": [
+      {
+        "tick": 48,
+        "pads": [
+          "E",
+          "N"
+        ]
+      }
+    ]
+  },
+  "equalsDirectCompleteRun": true,
+  "touchLedgerNoMissingOrDuplicate": true
+}

@@ -7,3 +7,38 @@ The end ticket shows the original start, finish, time and number of touched pads
 Save run and Open run preserve the chosen launcher and actual step history for resuming at the same clock. Reset begins a fresh run with the current launcher.
 
 Run the tests with node --test.
+
+Serve handover sheet (发球交接单)
+--------------------------------
+The page now has a Handover board below the track:
+- Replay Copper / Slate / Ash / Ivory returns the original table to each real
+  completed trajectory. Click a cushion-log row or an orange contact vertex on
+  the canvas to inspect the original tick, pad number/side, contact position and
+  incoming/outgoing velocity directions.
+- Two issued compliant routes are compared in one entry:
+  hs-rush-n      (4,4,end48): 1 beat / 48 clocks, one N pad at tick 36,
+                 end direction (4,-4) — speed priority;
+  hs-soft-direct (2,1,end96): 2 beats / 96 clocks, zero pads,
+                 end direction (2,1) — cushion-care priority.
+  Pick the shift priority and click "下发所选路线回执" to seal and download an
+  adoption receipt (sha256). Receipts persist in localStorage and can be
+  re-verified with the receipt file picker; resetting other launchers never
+  rewrites an adopted record.
+- The Ash card runs the corner save/resume proof in the browser (E+N at tick 48,
+  both axes flip once, no missing/duplicate contact).
+- The far guide groove cards walk the three independent reads (high=放行,
+  low=退回, mid-unread=等读) with the continuous signed clearance analysis and
+  SVG charts.
+
+Evidence package (generated, independently checkable)
+---------------------------------------------------
+  node scripts/build-evidence.mjs   # writes records/ (tickets PNG, CSVs, saves,
+                                    # handover sheet, groove cards, certificates,
+                                    # MANIFEST.json with sha256)
+  node scripts/verify-evidence.mjs # checks manifest hashes and every key number
+  node --test                       # 44 tests including handover/groove/evidence
+
+The old Copper and Slate end tickets are preserved byte-identical under
+records/original/copper/end-ticket.png and records/original/slate/end-ticket.png;
+their differences live only in the separate per-touch CSV/JSON accounts.
+The full Chinese handover sheet is HANDOVER.md.

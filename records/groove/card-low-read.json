@@ -1,0 +1,357 @@
+{
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "cardId": "G2-READ-LOW",
+  "title": "接卡二 · 实读低",
+  "key": "low-read",
+  "middleReadOffset": "1/4",
+  "middleReadY": "13/4",
+  "witnessId": "copper-arrival-witness",
+  "witnessArtifact": "records/original/copper/run.json",
+  "artifactSha256": "3e7b871b675396ce9ab2da7462a5bbdfd8b620318491b9ff06ab928c57c7bb37",
+  "velocityUsed": {
+    "vx": -8,
+    "vy": 2
+  },
+  "xDirectionRule": "x(t) = 6 + vx*t = 6 - 8t：自实交点沿原 x 负向，每单位时间 8 个原位置单位",
+  "yBallRule": "y_ball(t) = 3 + vy*t = 3 + 2t：沿原 y 正向，每单位时间 2 个原位置单位",
+  "band": {
+    "low": "-3/8",
+    "high": "1/8",
+    "inclusive": true
+  },
+  "status": "return",
+  "decisionLabel": "退回",
+  "decisionReason": "连续全程出现越带：最偏为 正侧（球高于槽心） c=1/4 @ t=1/4（x=4）；越界不只在头尾，而贯穿 S1/S2 两段直线内部，等号交点与区间见下方越界框。",
+  "stations": [
+    {
+      "t": "0",
+      "tNumber": 0,
+      "clockCell": "0",
+      "absoluteClockTick": "48",
+      "x": "6",
+      "xNumber": 6,
+      "yBall": "3",
+      "yBallNumber": 3,
+      "yGroove": "3",
+      "yGrooveNumber": 3,
+      "grooveOffset": "0",
+      "clearance": "0",
+      "clearanceNumber": 0
+    },
+    {
+      "t": "1/4",
+      "tNumber": 0.25,
+      "clockCell": "12",
+      "absoluteClockTick": "60",
+      "x": "4",
+      "xNumber": 4,
+      "yBall": "7/2",
+      "yBallNumber": 3.5,
+      "yGroove": "13/4",
+      "yGrooveNumber": 3.25,
+      "grooveOffset": "1/4",
+      "clearance": "1/4",
+      "clearanceNumber": 0.25
+    },
+    {
+      "t": "1/2",
+      "tNumber": 0.5,
+      "clockCell": "24",
+      "absoluteClockTick": "72",
+      "x": "2",
+      "xNumber": 2,
+      "yBall": "4",
+      "yBallNumber": 4,
+      "yGroove": "4",
+      "yGrooveNumber": 4,
+      "grooveOffset": "1",
+      "clearance": "0",
+      "clearanceNumber": 0
+    }
+  ],
+  "segments": [
+    {
+      "id": "S1",
+      "name": "头站 0 → 中站 1/4（x: 6 → 4）",
+      "tRange": [
+        "0",
+        "1/4"
+      ],
+      "clockCellRange": [
+        "0",
+        "12"
+      ],
+      "clearanceStart": "0",
+      "clearanceEnd": "1/4",
+      "highCrossing": {
+        "t": "1/8",
+        "clockCell": "6",
+        "point": {
+          "t": "1/8",
+          "tNumber": 0.125,
+          "clockCell": "6",
+          "absoluteClockTick": "54",
+          "x": "5",
+          "xNumber": 5,
+          "yBall": "13/4",
+          "yBallNumber": 3.25,
+          "yGroove": "25/8",
+          "yGrooveNumber": 3.125,
+          "grooveOffset": "1/8",
+          "clearance": "1/8",
+          "clearanceNumber": 0.125
+        }
+      },
+      "lowCrossing": null,
+      "excursions": [
+        {
+          "side": "positive",
+          "boundary": "+1/8",
+          "from": {
+            "t": "1/8",
+            "tNumber": 0.125,
+            "clockCell": "6",
+            "absoluteClockTick": "54",
+            "x": "5",
+            "xNumber": 5,
+            "yBall": "13/4",
+            "yBallNumber": 3.25,
+            "yGroove": "25/8",
+            "yGrooveNumber": 3.125,
+            "grooveOffset": "1/8",
+            "clearance": "1/8",
+            "clearanceNumber": 0.125
+          },
+          "to": {
+            "t": "1/4",
+            "tNumber": 0.25,
+            "clockCell": "12",
+            "absoluteClockTick": "60",
+            "x": "4",
+            "xNumber": 4,
+            "yBall": "7/2",
+            "yBallNumber": 3.5,
+            "yGroove": "13/4",
+            "yGrooveNumber": 3.25,
+            "grooveOffset": "1/4",
+            "clearance": "1/4",
+            "clearanceNumber": 0.25
+          },
+          "openInterval": "t ∈ (1/8, 1/4]"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "中站 1/4 → 尾站 1/2（x: 4 → 2）",
+      "tRange": [
+        "1/4",
+        "1/2"
+      ],
+      "clockCellRange": [
+        "12",
+        "24"
+      ],
+      "clearanceStart": "1/4",
+      "clearanceEnd": "0",
+      "highCrossing": {
+        "t": "3/8",
+        "clockCell": "18",
+        "point": {
+          "t": "3/8",
+          "tNumber": 0.375,
+          "clockCell": "18",
+          "absoluteClockTick": "66",
+          "x": "3",
+          "xNumber": 3,
+          "yBall": "15/4",
+          "yBallNumber": 3.75,
+          "yGroove": "29/8",
+          "yGrooveNumber": 3.625,
+          "grooveOffset": "5/8",
+          "clearance": "1/8",
+          "clearanceNumber": 0.125
+        }
+      },
+      "lowCrossing": null,
+      "excursions": [
+        {
+          "side": "positive",
+          "boundary": "+1/8",
+          "from": {
+            "t": "1/4",
+            "tNumber": 0.25,
+            "clockCell": "12",
+            "absoluteClockTick": "60",
+            "x": "4",
+            "xNumber": 4,
+            "yBall": "7/2",
+            "yBallNumber": 3.5,
+            "yGroove": "13/4",
+            "yGrooveNumber": 3.25,
+            "grooveOffset": "1/4",
+            "clearance": "1/4",
+            "clearanceNumber": 0.25
+          },
+          "to": {
+            "t": "3/8",
+            "tNumber": 0.375,
+            "clockCell": "18",
+            "absoluteClockTick": "66",
+            "x": "3",
+            "xNumber": 3,
+            "yBall": "15/4",
+            "yBallNumber": 3.75,
+            "yGroove": "29/8",
+            "yGrooveNumber": 3.625,
+            "grooveOffset": "5/8",
+            "clearance": "1/8",
+            "clearanceNumber": 0.125
+          },
+          "openInterval": "t ∈ [1/4, 3/8)"
+        }
+      ]
+    }
+  ],
+  "violations": [
+    {
+      "segment": "S1",
+      "segmentName": "头站 0 → 中站 1/4（x: 6 → 4）",
+      "side": "positive",
+      "boundary": "+1/8",
+      "from": {
+        "t": "1/8",
+        "tNumber": 0.125,
+        "clockCell": "6",
+        "absoluteClockTick": "54",
+        "x": "5",
+        "xNumber": 5,
+        "yBall": "13/4",
+        "yBallNumber": 3.25,
+        "yGroove": "25/8",
+        "yGrooveNumber": 3.125,
+        "grooveOffset": "1/8",
+        "clearance": "1/8",
+        "clearanceNumber": 0.125
+      },
+      "to": {
+        "t": "1/4",
+        "tNumber": 0.25,
+        "clockCell": "12",
+        "absoluteClockTick": "60",
+        "x": "4",
+        "xNumber": 4,
+        "yBall": "7/2",
+        "yBallNumber": 3.5,
+        "yGroove": "13/4",
+        "yGrooveNumber": 3.25,
+        "grooveOffset": "1/4",
+        "clearance": "1/4",
+        "clearanceNumber": 0.25
+      },
+      "openInterval": "t ∈ (1/8, 1/4]"
+    },
+    {
+      "segment": "S2",
+      "segmentName": "中站 1/4 → 尾站 1/2（x: 4 → 2）",
+      "side": "positive",
+      "boundary": "+1/8",
+      "from": {
+        "t": "1/4",
+        "tNumber": 0.25,
+        "clockCell": "12",
+        "absoluteClockTick": "60",
+        "x": "4",
+        "xNumber": 4,
+        "yBall": "7/2",
+        "yBallNumber": 3.5,
+        "yGroove": "13/4",
+        "yGrooveNumber": 3.25,
+        "grooveOffset": "1/4",
+        "clearance": "1/4",
+        "clearanceNumber": 0.25
+      },
+      "to": {
+        "t": "3/8",
+        "tNumber": 0.375,
+        "clockCell": "18",
+        "absoluteClockTick": "66",
+        "x": "3",
+        "xNumber": 3,
+        "yBall": "15/4",
+        "yBallNumber": 3.75,
+        "yGroove": "29/8",
+        "yGrooveNumber": 3.625,
+        "grooveOffset": "5/8",
+        "clearance": "1/8",
+        "clearanceNumber": 0.125
+      },
+      "openInterval": "t ∈ [1/4, 3/8)"
+    }
+  ],
+  "mergedViolation": {
+    "side": "positive",
+    "boundary": "+1/8",
+    "segmentChain": [
+      "S1",
+      "S2"
+    ],
+    "segmentNames": [
+      "头站 0 → 中站 1/4（x: 6 → 4）",
+      "中站 1/4 → 尾站 1/2（x: 4 → 2）"
+    ],
+    "entersAtEquality": {
+      "t": "1/8",
+      "tNumber": 0.125,
+      "clockCell": "6",
+      "absoluteClockTick": "54",
+      "x": "5",
+      "xNumber": 5,
+      "yBall": "13/4",
+      "yBallNumber": 3.25,
+      "yGroove": "25/8",
+      "yGrooveNumber": 3.125,
+      "grooveOffset": "1/8",
+      "clearance": "1/8",
+      "clearanceNumber": 0.125
+    },
+    "exitsAtEquality": {
+      "t": "3/8",
+      "tNumber": 0.375,
+      "clockCell": "18",
+      "absoluteClockTick": "66",
+      "x": "3",
+      "xNumber": 3,
+      "yBall": "15/4",
+      "yBallNumber": 3.75,
+      "yGroove": "29/8",
+      "yGrooveNumber": 3.625,
+      "grooveOffset": "5/8",
+      "clearance": "1/8",
+      "clearanceNumber": 0.125
+    },
+    "forbiddenOpenInterval": "t ∈ (1/8, 3/8) 拍；导槽原钟格 6 → 18（自 Copper 完跑 tick 48 的实交点起算；接续上游原钟为 tick 54 → 66）",
+    "deepest": {
+      "t": "1/4",
+      "clockCell": "12",
+      "x": "4",
+      "yBall": "7/2",
+      "yGroove": "13/4",
+      "clearance": "1/4",
+      "note": "中站实读 q=1/4（槽心 y=13/4），球线 y=7/2，有号差 1/4"
+    }
+  },
+  "worstBias": {
+    "side": "positive",
+    "sideLabel": "正侧最偏：y球 − y槽 为正（球在槽心上方 / 槽读低）",
+    "clearance": "1/4",
+    "clearanceNumber": 0.25,
+    "t": "1/4",
+    "clockCell": "12",
+    "x": "4",
+    "yBall": "7/2",
+    "yGroove": "13/4",
+    "withinBand": false,
+    "bandMargin": "-1/8"
+  }
+}

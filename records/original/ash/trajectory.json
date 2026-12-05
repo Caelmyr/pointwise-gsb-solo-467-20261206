@@ -1,0 +1,43 @@
+{
+  "code": "ash",
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "stateMode": "done",
+  "final": {
+    "tick": 48,
+    "beat": 1,
+    "x": 8,
+    "y": 4,
+    "vx": -6,
+    "vy": -3
+  },
+  "delivered": false,
+  "padIncidences": 2,
+  "contactMoments": 1,
+  "contacts": [
+    {
+      "contactNo": 1,
+      "tick": 48,
+      "beat": 1,
+      "pads": [
+        "E",
+        "N"
+      ],
+      "pad": "E+N",
+      "x": 8,
+      "y": 4,
+      "incoming": {
+        "vx": 6,
+        "vy": 3
+      },
+      "outgoing": {
+        "vx": -6,
+        "vy": -3
+      }
+    }
+  ],
+  "exports": {
+    "runJsonSha256": "1f36487a953d09c5505a889e350706a9cef1dd3e8ef4dd946c9836bad1924257",
+    "contactsCsvSha256": "936bee6f0409deda1dce41dbba0fe248e2fc3f6523f109530d5a76d6a5a54382",
+    "ticketPngSha256": "4debc839657836aa9a2194abca240754eea809fd8405a6e4ff5303629399c6f1"
+  }
+}

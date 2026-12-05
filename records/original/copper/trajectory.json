@@ -1,0 +1,42 @@
+{
+  "code": "copper",
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "stateMode": "done",
+  "final": {
+    "tick": 48,
+    "beat": 1,
+    "x": 6,
+    "y": 3,
+    "vx": -8,
+    "vy": 2
+  },
+  "delivered": true,
+  "padIncidences": 1,
+  "contactMoments": 1,
+  "contacts": [
+    {
+      "contactNo": 1,
+      "tick": 36,
+      "beat": 0.75,
+      "pads": [
+        "E"
+      ],
+      "pad": "E",
+      "x": 8,
+      "y": 2.5,
+      "incoming": {
+        "vx": 8,
+        "vy": 2
+      },
+      "outgoing": {
+        "vx": -8,
+        "vy": 2
+      }
+    }
+  ],
+  "exports": {
+    "runJsonSha256": "3e7b871b675396ce9ab2da7462a5bbdfd8b620318491b9ff06ab928c57c7bb37",
+    "contactsCsvSha256": "ea4daffecd2e276ba8e7d7eb2c37e9c4fcd6595de0dddf4973ac79983b6bd0a8",
+    "ticketPngSha256": "f6f4e6687859e3580c99bb0cbfda958b0f7f2ec6109187b79fff534f912dae4e"
+  }
+}

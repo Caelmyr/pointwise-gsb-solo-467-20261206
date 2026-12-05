@@ -1,0 +1,79 @@
+{
+  "kind": "cushion-handover-adoption-v1",
+  "sheetId": "CR-HANDOVER-467-1",
+  "adoptedAt": "2026-12-05T22:55:28.484Z",
+  "operator": "shift-operator-walkthrough",
+  "priorityChoice": "speed",
+  "adoptedRoute": {
+    "routeId": "hs-rush-n",
+    "sheetLine": "交接路 A",
+    "title": "一拍北垫单触快路",
+    "priority": "speed",
+    "priorityCn": "赶交优先（更快）",
+    "code": {
+      "vx": 4,
+      "vy": 4,
+      "end": 48
+    },
+    "delivered": true,
+    "originalClock": {
+      "tick": 48,
+      "beats": 1,
+      "clockCells": 48
+    },
+    "inTransit": {
+      "padCount": 1,
+      "contactMoments": 1,
+      "hits": [
+        {
+          "tick": 36,
+          "pads": [
+            "N"
+          ],
+          "x": 5,
+          "y": 4,
+          "incoming": {
+            "vx": 4,
+            "vy": 4
+          },
+          "outgoing": {
+            "vx": 4,
+            "vy": -4
+          }
+        }
+      ]
+    },
+    "endRealDirection": {
+      "vx": 4,
+      "vy": -4
+    },
+    "endPosition": {
+      "x": 6,
+      "y": 3
+    }
+  },
+  "issuedPair": [
+    {
+      "routeId": "hs-rush-n",
+      "originalClock": 48,
+      "padCount": 1,
+      "endDirection": {
+        "vx": 4,
+        "vy": -4
+      },
+      "compliant": true
+    },
+    {
+      "routeId": "hs-soft-direct",
+      "originalClock": 96,
+      "padCount": 0,
+      "endDirection": {
+        "vx": 2,
+        "vy": 1
+      },
+      "compliant": true
+    }
+  ],
+  "resetIndependence": "The receipt is a standalone sealed record; resetting the original table launcher or selecting other serve codes never rewrites it.",
+  "receiptSha256": "5f70639894b60ca89549e1d642548944753a6cb183f0df97566f986dd54dce00"
+}

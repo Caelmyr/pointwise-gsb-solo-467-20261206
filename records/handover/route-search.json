@@ -1,0 +1,228 @@
+{
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "count": 10,
+  "rows": [
+    {
+      "code": {
+        "vx": -8,
+        "vy": 2,
+        "end": 48
+      },
+      "endBeat": 1,
+      "padCount": 1,
+      "contactMoments": 1,
+      "endDirection": {
+        "vx": 8,
+        "vy": 2
+      },
+      "contacts": [
+        {
+          "tick": 12,
+          "pads": [
+            "W"
+          ],
+          "x": 0,
+          "y": 1.5
+        }
+      ]
+    },
+    {
+      "code": {
+        "vx": 4,
+        "vy": -4,
+        "end": 48
+      },
+      "endBeat": 1,
+      "padCount": 1,
+      "contactMoments": 1,
+      "endDirection": {
+        "vx": 4,
+        "vy": 4
+      },
+      "contacts": [
+        {
+          "tick": 12,
+          "pads": [
+            "S"
+          ],
+          "x": 3,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "code": {
+        "vx": 4,
+        "vy": 2,
+        "end": 48
+      },
+      "endBeat": 1,
+      "padCount": 0,
+      "contactMoments": 0,
+      "endDirection": {
+        "vx": 4,
+        "vy": 2
+      },
+      "contacts": []
+    },
+    {
+      "code": {
+        "vx": 4,
+        "vy": 4,
+        "end": 48
+      },
+      "endBeat": 1,
+      "padCount": 1,
+      "contactMoments": 1,
+      "endDirection": {
+        "vx": 4,
+        "vy": -4
+      },
+      "contacts": [
+        {
+          "tick": 36,
+          "pads": [
+            "N"
+          ],
+          "x": 5,
+          "y": 4
+        }
+      ]
+    },
+    {
+      "code": {
+        "vx": 8,
+        "vy": 2,
+        "end": 48
+      },
+      "endBeat": 1,
+      "padCount": 1,
+      "contactMoments": 1,
+      "endDirection": {
+        "vx": -8,
+        "vy": 2
+      },
+      "contacts": [
+        {
+          "tick": 36,
+          "pads": [
+            "E"
+          ],
+          "x": 8,
+          "y": 2.5
+        }
+      ]
+    },
+    {
+      "code": {
+        "vx": -4,
+        "vy": 1,
+        "end": 96
+      },
+      "endBeat": 2,
+      "padCount": 1,
+      "contactMoments": 1,
+      "endDirection": {
+        "vx": 4,
+        "vy": 1
+      },
+      "contacts": [
+        {
+          "tick": 24,
+          "pads": [
+            "W"
+          ],
+          "x": 0,
+          "y": 1.5
+        }
+      ]
+    },
+    {
+      "code": {
+        "vx": 2,
+        "vy": -2,
+        "end": 96
+      },
+      "endBeat": 2,
+      "padCount": 1,
+      "contactMoments": 1,
+      "endDirection": {
+        "vx": 2,
+        "vy": 2
+      },
+      "contacts": [
+        {
+          "tick": 24,
+          "pads": [
+            "S"
+          ],
+          "x": 3,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "code": {
+        "vx": 2,
+        "vy": 1,
+        "end": 96
+      },
+      "endBeat": 2,
+      "padCount": 0,
+      "contactMoments": 0,
+      "endDirection": {
+        "vx": 2,
+        "vy": 1
+      },
+      "contacts": []
+    },
+    {
+      "code": {
+        "vx": 2,
+        "vy": 2,
+        "end": 96
+      },
+      "endBeat": 2,
+      "padCount": 1,
+      "contactMoments": 1,
+      "endDirection": {
+        "vx": 2,
+        "vy": -2
+      },
+      "contacts": [
+        {
+          "tick": 72,
+          "pads": [
+            "N"
+          ],
+          "x": 5,
+          "y": 4
+        }
+      ]
+    },
+    {
+      "code": {
+        "vx": 4,
+        "vy": 1,
+        "end": 96
+      },
+      "endBeat": 2,
+      "padCount": 1,
+      "contactMoments": 1,
+      "endDirection": {
+        "vx": -4,
+        "vy": 1
+      },
+      "contacts": [
+        {
+          "tick": 72,
+          "pads": [
+            "E"
+          ],
+          "x": 8,
+          "y": 2.5
+        }
+      ]
+    }
+  ]
+}

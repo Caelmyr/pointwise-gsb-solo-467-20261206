@@ -1,0 +1,83 @@
+{
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "cardId": "G3-MID-UNREAD",
+  "title": "接卡三 · 中站未读",
+  "key": "mid-unread",
+  "middleReadOffset": null,
+  "middleReadY": null,
+  "witnessId": "copper-arrival-witness",
+  "witnessArtifact": "records/original/copper/run.json",
+  "artifactSha256": "3e7b871b675396ce9ab2da7462a5bbdfd8b620318491b9ff06ab928c57c7bb37",
+  "velocityUsed": {
+    "vx": -8,
+    "vy": 2
+  },
+  "xDirectionRule": "x(t) = 6 + vx*t = 6 - 8t：自实交点沿原 x 负向，每单位时间 8 个原位置单位",
+  "yBallRule": "y_ball(t) = 3 + vy*t = 3 + 2t：沿原 y 正向，每单位时间 2 个原位置单位",
+  "band": {
+    "low": "-3/8",
+    "high": "1/8",
+    "inclusive": true
+  },
+  "status": "wait-read",
+  "decisionLabel": "等读",
+  "decisionReason": "中站 (t=1/4, x=4) 槽心未读，三段折线缺中间控制点；不得以头尾直线（q=1/2）冒充实读，接卡挂起待校测。",
+  "stations": [
+    {
+      "t": "0",
+      "tNumber": 0,
+      "clockCell": "0",
+      "absoluteClockTick": "48",
+      "x": "6",
+      "xNumber": 6,
+      "yBall": "3",
+      "yBallNumber": 3,
+      "yGroove": "3",
+      "yGrooveNumber": 3,
+      "grooveOffset": "0",
+      "clearance": "0",
+      "clearanceNumber": 0
+    },
+    {
+      "t": "1/4",
+      "tNumber": 0.25,
+      "clockCell": "12",
+      "absoluteClockTick": "60",
+      "x": "4",
+      "xNumber": 4,
+      "yBall": "7/2",
+      "yBallNumber": 3.5,
+      "yGroove": null,
+      "yGrooveNumber": null,
+      "grooveOffset": null,
+      "clearance": null,
+      "clearanceNumber": null
+    },
+    {
+      "t": "1/2",
+      "tNumber": 0.5,
+      "clockCell": "24",
+      "absoluteClockTick": "72",
+      "x": "2",
+      "xNumber": 2,
+      "yBall": "4",
+      "yBallNumber": 4,
+      "yGroove": "4",
+      "yGrooveNumber": 4,
+      "grooveOffset": "1",
+      "clearance": "0",
+      "clearanceNumber": 0
+    }
+  ],
+  "calibrationRange": {
+    "middleOffsetMin": "3/8",
+    "middleOffsetMax": "7/8",
+    "middleYMin": "27/8",
+    "middleYMax": "31/8",
+    "derivation": "中站有号差 c(1/4)=1/2-q；两段折线的差均在端点间线性，故全程入带当且仅当 -3/8 <= 1/2-q <= +1/8，即 3/8 <= q <= 7/8（两端等号放行）。"
+  },
+  "worstBias": null,
+  "violations": [],
+  "segments": [],
+  "mergedViolation": null
+}

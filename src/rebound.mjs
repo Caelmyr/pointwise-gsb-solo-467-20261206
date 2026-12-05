@@ -10,12 +10,16 @@ function axis(position, speed, size, tick){
   return {at,velocity:phase<limit?speed:-speed};
 }
 
-export function sample(id,tick){
-  const {vx,vy,end}=launcher(id);
+export function sampleCode(code,tick){
+  const {end}=code;
   originalTick(tick,end);
-  const x=axis(start.x,vx,width,tick);
-  const y=axis(start.y,vy,height,tick);
+  const x=axis(start.x,code.vx,width,tick);
+  const y=axis(start.y,code.vy,height,tick);
   return {tick,x:x.at,y:y.at,vx:x.velocity,vy:y.velocity};
+}
+
+export function sample(id,tick){
+  return sampleCode(launcher(id),tick);
 }
 
 function taps(startAt,speed,size,low,high,end){
@@ -30,8 +34,8 @@ function taps(startAt,speed,size,low,high,end){
   return out;
 }
 
-export function touches(id,until){
-  const {end,vx,vy}=launcher(id);
+export function touchesCode(code,until){
+  const {end,vx,vy}=code;
   originalTick(until,end);
   const byTick=new Map();
   const hits=[...taps(start.x,vx,width,'W','E',until),...taps(start.y,vy,height,'S','N',until)];
@@ -40,7 +44,11 @@ export function touches(id,until){
     byTick.get(tick).push(pad);
   }
   return [...byTick].sort(([a],[b])=>a-b).map(([tick,pads])=>{
-    const before=sample(id,tick-1);
-    return {...sample(id,tick),pads,inVx:before.vx,inVy:before.vy};
+    const before=sampleCode(code,tick-1);
+    return {...sampleCode(code,tick),pads,inVx:before.vx,inVy:before.vy};
   });
+}
+
+export function touches(id,until){
+  return touchesCode(launcher(id),until);
 }

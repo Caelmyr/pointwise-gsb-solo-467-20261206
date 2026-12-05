@@ -1,0 +1,150 @@
+{
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "testSheet": "current Ash corner test (test/cushion.test.mjs: exact northeast corner flips both physical axes once)",
+  "run": {
+    "code": "ash",
+    "vx": 6,
+    "vy": 3,
+    "endTick": 48
+  },
+  "corner": {
+    "contactNo": 1,
+    "tick": 48,
+    "beat": 1,
+    "pads": [
+      "E",
+      "N"
+    ],
+    "pad": "E+N",
+    "x": 8,
+    "y": 4,
+    "incoming": {
+      "vx": 6,
+      "vy": 3
+    },
+    "outgoing": {
+      "vx": -6,
+      "vy": -3
+    }
+  },
+  "axisVerdicts": [
+    {
+      "axis": "x",
+      "edge": "E (x=8)",
+      "momentTick": 48,
+      "incomingVelocity": 6,
+      "outgoingVelocity": -6,
+      "flippedExactlyOnce": true
+    },
+    {
+      "axis": "y",
+      "edge": "N (y=4)",
+      "momentTick": 48,
+      "incomingVelocity": 3,
+      "outgoingVelocity": -3,
+      "flippedExactlyOnce": true
+    }
+  ],
+  "sameMomentTwoEdgesOneRecord": {
+    "contactMoments": 1,
+    "pads": [
+      "E",
+      "N"
+    ],
+    "padIncidences": 2
+  },
+  "saveResume": {
+    "cornerContact": {
+      "kind": "original-archive-stop-resume-continue",
+      "code": "ash",
+      "label": "ash-corner-contact",
+      "generatedAt": "2026-12-05T22:55:28.484Z",
+      "stopAfterSteps": 8,
+      "stepTicks": [
+        6,
+        12,
+        18,
+        24,
+        30,
+        36,
+        42,
+        48
+      ],
+      "stopTick": 48,
+      "stopMode": "done",
+      "saveFile": "records/original/ash/ash-corner-contact.save.json",
+      "saveSha256": "e890de3a278c53625dca5cf0054e278cca70f738d192c9902099748307c839a1",
+      "reopenedStateDeepEqual": true,
+      "reopenedHitsIdentical": true,
+      "contactsAtStop": [
+        {
+          "tick": 48,
+          "pads": [
+            "E",
+            "N"
+          ],
+          "x": 8,
+          "y": 4
+        }
+      ],
+      "continuedToFinish": false,
+      "terminalContactIntact": {
+        "contactMoments": 1,
+        "padIncidences": 2,
+        "cornerPads": [
+          "E",
+          "N"
+        ],
+        "bothAxesFlippedOnce": true
+      },
+      "extraAdvanceAfterReopenRejected": true,
+      "rejectionMessage": "Start a new run before moving the puck.",
+      "touchLedgerNoMissingOrDuplicate": true
+    },
+    "oneCellBeforeThenStepIntoCorner": {
+      "kind": "original-archive-stop-resume-continue",
+      "code": "ash",
+      "label": "ash-one-cell-before-corner",
+      "generatedAt": "2026-12-05T22:55:28.484Z",
+      "stopAfterSteps": 7,
+      "stepTicks": [
+        6,
+        12,
+        18,
+        24,
+        30,
+        36,
+        42
+      ],
+      "stopTick": 42,
+      "stopMode": "moving",
+      "saveFile": "records/original/ash/ash-one-cell-before-corner.save.json",
+      "saveSha256": "ab5eff50efd2b9c422750d92e66d935c0b4aa9753af5126af937f64f10cbb2d0",
+      "reopenedStateDeepEqual": true,
+      "reopenedHitsIdentical": true,
+      "contactsAtStop": [],
+      "continuedToFinish": true,
+      "continuedFinal": {
+        "tick": 48,
+        "x": 8,
+        "y": 4,
+        "vx": -6,
+        "vy": -3,
+        "padIncidences": 2,
+        "contactMoments": 1,
+        "contacts": [
+          {
+            "tick": 48,
+            "pads": [
+              "E",
+              "N"
+            ]
+          }
+        ]
+      },
+      "equalsDirectCompleteRun": true,
+      "touchLedgerNoMissingOrDuplicate": true
+    }
+  },
+  "codeCannotRewriteMidRunDirection": "The save stores launcher id \"ash\" and the action sequence; archive.resume replays setup(\"ash\")+actions. Selecting another code in the UI is disabled while moving and only creates a fresh ready state; it never mutates the resumed run."
+}

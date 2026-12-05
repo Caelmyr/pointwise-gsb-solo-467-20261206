@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "cardId": "G1-READ-HIGH",
+  "title": "接卡一 · 真实读高",
+  "key": "high-read",
+  "middleReadOffset": "3/4",
+  "middleReadY": "15/4",
+  "witnessId": "copper-arrival-witness",
+  "witnessArtifact": "records/original/copper/run.json",
+  "artifactSha256": "3e7b871b675396ce9ab2da7462a5bbdfd8b620318491b9ff06ab928c57c7bb37",
+  "velocityUsed": {
+    "vx": -8,
+    "vy": 2
+  },
+  "xDirectionRule": "x(t) = 6 + vx*t = 6 - 8t：自实交点沿原 x 负向，每单位时间 8 个原位置单位",
+  "yBallRule": "y_ball(t) = 3 + vy*t = 3 + 2t：沿原 y 正向，每单位时间 2 个原位置单位",
+  "band": {
+    "low": "-3/8",
+    "high": "1/8",
+    "inclusive": true
+  },
+  "status": "pass",
+  "decisionLabel": "放行",
+  "decisionReason": "连续全程（含两段直线内部）最偏点在 1/4 站（x=4）：c=-1/4，位于容差带 [-3/8, 1/8] 内，碰等号规则不触发越界。",
+  "stations": [
+    {
+      "t": "0",
+      "tNumber": 0,
+      "clockCell": "0",
+      "absoluteClockTick": "48",
+      "x": "6",
+      "xNumber": 6,
+      "yBall": "3",
+      "yBallNumber": 3,
+      "yGroove": "3",
+      "yGrooveNumber": 3,
+      "grooveOffset": "0",
+      "clearance": "0",
+      "clearanceNumber": 0
+    },
+    {
+      "t": "1/4",
+      "tNumber": 0.25,
+      "clockCell": "12",
+      "absoluteClockTick": "60",
+      "x": "4",
+      "xNumber": 4,
+      "yBall": "7/2",
+      "yBallNumber": 3.5,
+      "yGroove": "15/4",
+      "yGrooveNumber": 3.75,
+      "grooveOffset": "3/4",
+      "clearance": "-1/4",
+      "clearanceNumber": -0.25
+    },
+    {
+      "t": "1/2",
+      "tNumber": 0.5,
+      "clockCell": "24",
+      "absoluteClockTick": "72",
+      "x": "2",
+      "xNumber": 2,
+      "yBall": "4",
+      "yBallNumber": 4,
+      "yGroove": "4",
+      "yGrooveNumber": 4,
+      "grooveOffset": "1",
+      "clearance": "0",
+      "clearanceNumber": 0
+    }
+  ],
+  "segments": [
+    {
+      "id": "S1",
+      "name": "头站 0 → 中站 1/4（x: 6 → 4）",
+      "tRange": [
+        "0",
+        "1/4"
+      ],
+      "clockCellRange": [
+        "0",
+        "12"
+      ],
+      "clearanceStart": "0",
+      "clearanceEnd": "-1/4",
+      "highCrossing": null,
+      "lowCrossing": null,
+      "excursions": []
+    },
+    {
+      "id": "S2",
+      "name": "中站 1/4 → 尾站 1/2（x: 4 → 2）",
+      "tRange": [
+        "1/4",
+        "1/2"
+      ],
+      "clockCellRange": [
+        "12",
+        "24"
+      ],
+      "clearanceStart": "-1/4",
+      "clearanceEnd": "0",
+      "highCrossing": null,
+      "lowCrossing": null,
+      "excursions": []
+    }
+  ],
+  "violations": [],
+  "mergedViolation": null,
+  "worstBias": {
+    "side": "negative",
+    "sideLabel": "负侧最偏：y球 − y槽 为负（球在槽心下方 / 槽读高）",
+    "clearance": "-1/4",
+    "clearanceNumber": -0.25,
+    "t": "1/4",
+    "clockCell": "12",
+    "x": "4",
+    "yBall": "7/2",
+    "yGroove": "15/4",
+    "withinBand": true,
+    "bandMargin": "1/8"
+  }
+}

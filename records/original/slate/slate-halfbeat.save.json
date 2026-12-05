@@ -1,0 +1,11 @@
+{
+  "version": "cushion-run-v1",
+  "launcher": "slate",
+  "actions": [
+    "launch",
+    "step",
+    "step",
+    "step",
+    "step"
+  ]
+}

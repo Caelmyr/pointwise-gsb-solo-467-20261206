@@ -1,0 +1,54 @@
+{
+  "sheetId": "CR-HANDOVER-467-1",
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "issuedPair": [
+    {
+      "routeId": "hs-rush-n",
+      "title": "一拍北垫单触快路",
+      "priority": "speed",
+      "originalClock": {
+        "tick": 48,
+        "beats": 1
+      },
+      "inTransitPadCount": 1,
+      "contactMoments": 1,
+      "endRealDirection": {
+        "vx": 4,
+        "vy": -4
+      },
+      "compliant": true
+    },
+    {
+      "routeId": "hs-soft-direct",
+      "title": "两拍原线零触稳路",
+      "priority": "cushion",
+      "originalClock": {
+        "tick": 96,
+        "beats": 2
+      },
+      "inTransitPadCount": 0,
+      "contactMoments": 0,
+      "endRealDirection": {
+        "vx": 2,
+        "vy": 1
+      },
+      "compliant": true
+    }
+  ],
+  "operatorChoicePendingInWebEntry": true,
+  "walkthroughSealedReceipts": {
+    "speedPriority": "records/handover/adoption-speed.receipt.json",
+    "cushionPriority": "records/handover/adoption-cushion.receipt.json"
+  },
+  "requiredResumeProofs": {
+    "originalSlateHalfbeat": "records/original/slate/save-resume-proof-slate-halfbeat.json",
+    "originalCopperContactStop": "records/original/copper/save-resume-proof-copper-at-e36-contact.json",
+    "ashCorner": "records/original/ash/save-resume-proof-ash-corner-contact.json",
+    "newRouteHalfbeat": "records/handover/halfbeat-resume-proof.json"
+  },
+  "grooveVerdicts": {
+    "G1-READ-HIGH": "pass 放行",
+    "G2-READ-LOW": "return 退回",
+    "G3-MID-UNREAD": "wait-read 等读"
+  }
+}

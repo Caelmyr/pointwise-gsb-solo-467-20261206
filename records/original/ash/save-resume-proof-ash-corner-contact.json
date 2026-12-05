@@ -1,0 +1,47 @@
+{
+  "kind": "original-archive-stop-resume-continue",
+  "code": "ash",
+  "label": "ash-corner-contact",
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "stopAfterSteps": 8,
+  "stepTicks": [
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48
+  ],
+  "stopTick": 48,
+  "stopMode": "done",
+  "saveFile": "records/original/ash/ash-corner-contact.save.json",
+  "saveSha256": "e890de3a278c53625dca5cf0054e278cca70f738d192c9902099748307c839a1",
+  "reopenedStateDeepEqual": true,
+  "reopenedHitsIdentical": true,
+  "contactsAtStop": [
+    {
+      "tick": 48,
+      "pads": [
+        "E",
+        "N"
+      ],
+      "x": 8,
+      "y": 4
+    }
+  ],
+  "continuedToFinish": false,
+  "terminalContactIntact": {
+    "contactMoments": 1,
+    "padIncidences": 2,
+    "cornerPads": [
+      "E",
+      "N"
+    ],
+    "bothAxesFlippedOnce": true
+  },
+  "extraAdvanceAfterReopenRejected": true,
+  "rejectionMessage": "Start a new run before moving the puck.",
+  "touchLedgerNoMissingOrDuplicate": true
+}

@@ -1,0 +1,22 @@
+{
+  "code": "ivory",
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "stateMode": "done",
+  "final": {
+    "tick": 96,
+    "beat": 2,
+    "x": 6,
+    "y": 3,
+    "vx": 2,
+    "vy": 1
+  },
+  "delivered": true,
+  "padIncidences": 0,
+  "contactMoments": 0,
+  "contacts": [],
+  "exports": {
+    "runJsonSha256": "1a4d67acd6485a43b99a6766d6285e1fcffe710b01c889346e22d2d26927d983",
+    "contactsCsvSha256": "0f00b24b4f18820ca637a7cf9c450bc5c6d601023e601a96a0ddbf3a9b151c55",
+    "ticketPngSha256": "5896b982a243aaaa0b1ae3e0f025ee46ede365cf961a9d421637004466e02a33"
+  }
+}

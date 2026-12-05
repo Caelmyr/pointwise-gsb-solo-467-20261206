@@ -1,0 +1,49 @@
+{
+  "kind": "original-archive-stop-resume-continue",
+  "code": "slate",
+  "label": "slate-halfbeat",
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "stopAfterSteps": 4,
+  "stepTicks": [
+    6,
+    12,
+    18,
+    24
+  ],
+  "stopTick": 24,
+  "stopMode": "moving",
+  "saveFile": "records/original/slate/slate-halfbeat.save.json",
+  "saveSha256": "ccda4eb088b30eb4cb46b70e3f237a9741921055143e017e4a3e93558839b1c3",
+  "reopenedStateDeepEqual": true,
+  "reopenedHitsIdentical": true,
+  "contactsAtStop": [
+    {
+      "tick": 12,
+      "pads": [
+        "W"
+      ],
+      "x": 0,
+      "y": 1.5
+    }
+  ],
+  "continuedToFinish": true,
+  "continuedFinal": {
+    "tick": 48,
+    "x": 6,
+    "y": 3,
+    "vx": 8,
+    "vy": 2,
+    "padIncidences": 1,
+    "contactMoments": 1,
+    "contacts": [
+      {
+        "tick": 12,
+        "pads": [
+          "W"
+        ]
+      }
+    ]
+  },
+  "equalsDirectCompleteRun": true,
+  "touchLedgerNoMissingOrDuplicate": true
+}

@@ -1,0 +1,8 @@
+{
+  "version": "cushion-run-v1",
+  "launcher": "ash",
+  "actions": [
+    "launch",
+    "finish"
+  ]
+}

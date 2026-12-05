@@ -1,0 +1,51 @@
+{
+  "kind": "original-archive-stop-resume-continue",
+  "code": "copper",
+  "label": "copper-at-e36-contact",
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "stopAfterSteps": 6,
+  "stepTicks": [
+    6,
+    12,
+    18,
+    24,
+    30,
+    36
+  ],
+  "stopTick": 36,
+  "stopMode": "moving",
+  "saveFile": "records/original/copper/copper-at-e36-contact.save.json",
+  "saveSha256": "b30c16a3663dd125084f74190c9d8fa4143dbf844f96405ee1402d4ade121955",
+  "reopenedStateDeepEqual": true,
+  "reopenedHitsIdentical": true,
+  "contactsAtStop": [
+    {
+      "tick": 36,
+      "pads": [
+        "E"
+      ],
+      "x": 8,
+      "y": 2.5
+    }
+  ],
+  "continuedToFinish": true,
+  "continuedFinal": {
+    "tick": 48,
+    "x": 6,
+    "y": 3,
+    "vx": -8,
+    "vy": 2,
+    "padIncidences": 1,
+    "contactMoments": 1,
+    "contacts": [
+      {
+        "tick": 36,
+        "pads": [
+          "E"
+        ]
+      }
+    ]
+  },
+  "equalsDirectCompleteRun": true,
+  "touchLedgerNoMissingOrDuplicate": true
+}

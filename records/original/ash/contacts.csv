@@ -1,0 +1,4 @@
+tick48,x,y,role,incoming,out_vx,out_vy
+0,2,1,start,,6,3
+48,8,4,E+N,6:3,-6,-3
+48,8,4,end,,-6,-3

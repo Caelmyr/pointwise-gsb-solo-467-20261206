@@ -1,0 +1,35 @@
+{
+  "kind": "handover-halfbeat-save-resume-finish",
+  "routeId": "hs-rush-n",
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "stopTick": 24,
+  "stopBeat": 0.5,
+  "stopPosition": {
+    "x": 4,
+    "y": 3
+  },
+  "saveFile": "records/handover/hs-rush-n-halfbeat.save.json",
+  "saveSha256": "ef0087b977bdea455cfa5eecce426a6ab8e1ced80fc1d3eef87bcf5b9f4984ed",
+  "reopenedStateDeepEqual": true,
+  "hitsAtHalfbeat": [],
+  "continuedFinal": {
+    "tick": 48,
+    "x": 6,
+    "y": 3,
+    "vx": 4,
+    "vy": -4,
+    "padCount": 1,
+    "hits": [
+      {
+        "tick": 36,
+        "pads": [
+          "N"
+        ],
+        "x": 5,
+        "y": 4
+      }
+    ],
+    "delivered": true
+  },
+  "equalsIssuedEvaluation": true
+}

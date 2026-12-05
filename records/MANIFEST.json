@@ -1,0 +1,232 @@
+{
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "project": "Cushion Run — gsb_solo_467_1 serve handover package",
+  "fileCount": 45,
+  "files": [
+    {
+      "path": "records/groove/card-high-read.json",
+      "bytes": 3023,
+      "sha256": "91559cca2da247184e51258e343c5c11ab4e93fe9eddc6611fbc738f67852a2d"
+    },
+    {
+      "path": "records/groove/card-low-read.json",
+      "bytes": 9224,
+      "sha256": "c342b0620f3c8d9be3081054514071c6abe3dc0e99716264b623bb933e3d00a4"
+    },
+    {
+      "path": "records/groove/card-mid-unread.json",
+      "bytes": 2343,
+      "sha256": "16dd6dbbe874f0cfb8b10842a11c1cec12036755a5fabf99a6b7920cc1e694f6"
+    },
+    {
+      "path": "records/groove/clearance-high.svg",
+      "bytes": 3264,
+      "sha256": "e9f3284eed934ff4cb047e7fc42caef7c8673f12e4f51a5e318bdf057025e607"
+    },
+    {
+      "path": "records/groove/clearance-low.svg",
+      "bytes": 3709,
+      "sha256": "610c541600be24965d3f788d35325d4fab585c6eb4b1c3e632cd05bc8e645bc9"
+    },
+    {
+      "path": "records/groove/clearance-unread.svg",
+      "bytes": 3406,
+      "sha256": "c10ac6bc73f2807b440d471f09fb3d29743c5e42e79535a0e270e61f811238d8"
+    },
+    {
+      "path": "records/groove/copper-witness.json",
+      "bytes": 1113,
+      "sha256": "e72e353396248b4e5331391c6171ebb618d575e106aced5bf0d01dbd8e91fe85"
+    },
+    {
+      "path": "records/groove/groove-analysis.json",
+      "bytes": 17431,
+      "sha256": "8197e1f3c9f49344d589192bcfcf84f5fea09db11772b5fb0ba53764b294f23c"
+    },
+    {
+      "path": "records/groove/shift-takeover-certificate.json",
+      "bytes": 6052,
+      "sha256": "db44dda8ba1d9955e035fd9dcda45190e7eb0b89e32fd558866258af9677a9c0"
+    },
+    {
+      "path": "records/handover/adoption-cushion.receipt.json",
+      "bytes": 1442,
+      "sha256": "f9b771e73bfd0edec3d7c1b6e6a1052387216d8a6eb8f64df15e65961ec76352"
+    },
+    {
+      "path": "records/handover/adoption-speed.receipt.json",
+      "bytes": 1703,
+      "sha256": "8491ce7cadce01187479679c0eed4dbb86bab165b93526512945182be5bfa8cc"
+    },
+    {
+      "path": "records/handover/halfbeat-resume-proof.json",
+      "bytes": 714,
+      "sha256": "1e1b82608f6988176657da3d55cce0e6fb06c64179fe5256db49594440aae4b8"
+    },
+    {
+      "path": "records/handover/handover-sheet.json",
+      "bytes": 29584,
+      "sha256": "5558ad3774ba59bf98db7589fba2a6bd055acc273e425721fa6afe1e329a1d01"
+    },
+    {
+      "path": "records/handover/hs-rush-n-halfbeat.save.json",
+      "bytes": 146,
+      "sha256": "ef0087b977bdea455cfa5eecce426a6ab8e1ced80fc1d3eef87bcf5b9f4984ed"
+    },
+    {
+      "path": "records/handover/immutability-check.json",
+      "bytes": 929,
+      "sha256": "cf31ed3e5540259d37bf3db9806e26a3c6e59b5a064316321435df37d0dd5594"
+    },
+    {
+      "path": "records/handover/route-search.json",
+      "bytes": 3609,
+      "sha256": "1fbf45d9f1e4bed944b705dcde0286c652dacaf834b996684c167b51fa35a0e4"
+    },
+    {
+      "path": "records/handover/routes-comparison.json",
+      "bytes": 3938,
+      "sha256": "bcafd1e8cfbc92dc6fe3fac35a9f766f6f53f836b91079c3c6f1b92a7e4c62ec"
+    },
+    {
+      "path": "records/handover/shift-conclusion.json",
+      "bytes": 1530,
+      "sha256": "415b6f3fa7a7864ee2eb0add48968e2a94ffe258f8205b2a4900adf8f8fd12be"
+    },
+    {
+      "path": "records/original/ash/ash-corner-contact.save.json",
+      "bytes": 184,
+      "sha256": "e890de3a278c53625dca5cf0054e278cca70f738d192c9902099748307c839a1"
+    },
+    {
+      "path": "records/original/ash/ash-one-cell-before-corner.save.json",
+      "bytes": 172,
+      "sha256": "ab5eff50efd2b9c422750d92e66d935c0b4aa9753af5126af937f64f10cbb2d0"
+    },
+    {
+      "path": "records/original/ash/contacts.csv",
+      "bytes": 95,
+      "sha256": "936bee6f0409deda1dce41dbba0fe248e2fc3f6523f109530d5a76d6a5a54382"
+    },
+    {
+      "path": "records/original/ash/corner-check.json",
+      "bytes": 3637,
+      "sha256": "d9fca11b17d6ef2cc19788801c826b6e52c5409920aeb95248676c5b319f0560"
+    },
+    {
+      "path": "records/original/ash/end-ticket.png",
+      "bytes": 108,
+      "sha256": "4debc839657836aa9a2194abca240754eea809fd8405a6e4ff5303629399c6f1"
+    },
+    {
+      "path": "records/original/ash/run.json",
+      "bytes": 102,
+      "sha256": "1f36487a953d09c5505a889e350706a9cef1dd3e8ef4dd946c9836bad1924257"
+    },
+    {
+      "path": "records/original/ash/save-resume-proof-ash-corner-contact.json",
+      "bytes": 992,
+      "sha256": "91cb3a2ca7d5f23530cb14a0148680c3e44ba2b2b7de1ee0686d527b314e164a"
+    },
+    {
+      "path": "records/original/ash/save-resume-proof-ash-one-cell-before-corner.json",
+      "bytes": 916,
+      "sha256": "7069f9abb5455bd67805ba2f4b11be82f892238ee1cf7d9d1c3148763ab6b30d"
+    },
+    {
+      "path": "records/original/ash/trajectory.json",
+      "bytes": 860,
+      "sha256": "ecbf81309f34c5c115e89e037e229f8f11d6cf04d7211f25a17c6d174fce6579"
+    },
+    {
+      "path": "records/original/copper/contacts.csv",
+      "bytes": 93,
+      "sha256": "ea4daffecd2e276ba8e7d7eb2c37e9c4fcd6595de0dddf4973ac79983b6bd0a8"
+    },
+    {
+      "path": "records/original/copper/copper-at-e36-contact.save.json",
+      "bytes": 163,
+      "sha256": "b30c16a3663dd125084f74190c9d8fa4143dbf844f96405ee1402d4ade121955"
+    },
+    {
+      "path": "records/original/copper/end-ticket.png",
+      "bytes": 109,
+      "sha256": "f6f4e6687859e3580c99bb0cbfda958b0f7f2ec6109187b79fff534f912dae4e"
+    },
+    {
+      "path": "records/original/copper/run.json",
+      "bytes": 105,
+      "sha256": "3e7b871b675396ce9ab2da7462a5bbdfd8b620318491b9ff06ab928c57c7bb37"
+    },
+    {
+      "path": "records/original/copper/save-resume-proof-copper-at-e36-contact.json",
+      "bytes": 987,
+      "sha256": "d02d0545134056dc9c3e800b6290ac7ce21a97e17e51d3f20070f27458cf45b5"
+    },
+    {
+      "path": "records/original/copper/trajectory.json",
+      "bytes": 850,
+      "sha256": "3c7af8ab7a565008e085ed5483b6cb8fcf6d83f711d3edf2052363ac5be3b144"
+    },
+    {
+      "path": "records/original/ivory/contacts.csv",
+      "bytes": 72,
+      "sha256": "0f00b24b4f18820ca637a7cf9c450bc5c6d601023e601a96a0ddbf3a9b151c55"
+    },
+    {
+      "path": "records/original/ivory/end-ticket.png",
+      "bytes": 108,
+      "sha256": "5896b982a243aaaa0b1ae3e0f025ee46ede365cf961a9d421637004466e02a33"
+    },
+    {
+      "path": "records/original/ivory/run.json",
+      "bytes": 104,
+      "sha256": "1a4d67acd6485a43b99a6766d6285e1fcffe710b01c889346e22d2d26927d983"
+    },
+    {
+      "path": "records/original/ivory/trajectory.json",
+      "bytes": 564,
+      "sha256": "137702ed63910bb9513ef81e7a6bbe054619ec212f747e01baaf6820b18a629c"
+    },
+    {
+      "path": "records/original/photo-vs-ledger.json",
+      "bytes": 2537,
+      "sha256": "dddf4ea5b68734419a174c23c08123dd333cffffcfe3c1e89c13fd7960b27a17"
+    },
+    {
+      "path": "records/original/slate/contacts.csv",
+      "bytes": 93,
+      "sha256": "fc4338791a5c245e48f3ea625b74a2f9a0c8a6cbfb88e7687b1711a5e0f3d359"
+    },
+    {
+      "path": "records/original/slate/end-ticket.png",
+      "bytes": 109,
+      "sha256": "f6f4e6687859e3580c99bb0cbfda958b0f7f2ec6109187b79fff534f912dae4e"
+    },
+    {
+      "path": "records/original/slate/run.json",
+      "bytes": 104,
+      "sha256": "6655ca9d5683cbf64ad1121ca3e4386638bb495f2b1c435a9f64b54ce9a6288b"
+    },
+    {
+      "path": "records/original/slate/save-resume-proof-slate-halfbeat.json",
+      "bytes": 954,
+      "sha256": "08bd868ec1479e0d77a328ac9753e3af6b60ebe128f738a208be57fed37a421f"
+    },
+    {
+      "path": "records/original/slate/slate-halfbeat.save.json",
+      "bytes": 138,
+      "sha256": "ccda4eb088b30eb4cb46b70e3f237a9741921055143e017e4a3e93558839b1c3"
+    },
+    {
+      "path": "records/original/slate/trajectory.json",
+      "bytes": 848,
+      "sha256": "fe517ac059d73a935b1e852e41565fcf5035ca75817d1f5a97998074d06db29e"
+    },
+    {
+      "path": "records/README.md",
+      "bytes": 1622,
+      "sha256": "fa8d33bdd9e02f600dd363f366244c95dadcb124915587e8fc1ad1d5b0088d42"
+    }
+  ]
+}

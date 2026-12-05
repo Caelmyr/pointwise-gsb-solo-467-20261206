@@ -1,0 +1,11 @@
+{
+  "version": "cushion-handover-v1",
+  "routeId": "hs-rush-n",
+  "actions": [
+    "launch",
+    "step",
+    "step",
+    "step",
+    "step"
+  ]
+}

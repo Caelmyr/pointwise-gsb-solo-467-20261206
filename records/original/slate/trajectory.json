@@ -1,0 +1,42 @@
+{
+  "code": "slate",
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "stateMode": "done",
+  "final": {
+    "tick": 48,
+    "beat": 1,
+    "x": 6,
+    "y": 3,
+    "vx": 8,
+    "vy": 2
+  },
+  "delivered": true,
+  "padIncidences": 1,
+  "contactMoments": 1,
+  "contacts": [
+    {
+      "contactNo": 1,
+      "tick": 12,
+      "beat": 0.25,
+      "pads": [
+        "W"
+      ],
+      "pad": "W",
+      "x": 0,
+      "y": 1.5,
+      "incoming": {
+        "vx": -8,
+        "vy": 2
+      },
+      "outgoing": {
+        "vx": 8,
+        "vy": 2
+      }
+    }
+  ],
+  "exports": {
+    "runJsonSha256": "6655ca9d5683cbf64ad1121ca3e4386638bb495f2b1c435a9f64b54ce9a6288b",
+    "contactsCsvSha256": "fc4338791a5c245e48f3ea625b74a2f9a0c8a6cbfb88e7687b1711a5e0f3d359",
+    "ticketPngSha256": "f6f4e6687859e3580c99bb0cbfda958b0f7f2ec6109187b79fff534f912dae4e"
+  }
+}

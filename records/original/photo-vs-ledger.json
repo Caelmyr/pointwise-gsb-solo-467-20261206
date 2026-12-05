@@ -1,0 +1,73 @@
+{
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "oldTicket": {
+    "format": "native 12x8 RGBA ticket from src/paper.mjs ticket(state), encoded to PNG by scripts/build-evidence.mjs",
+    "copperPng": "records/original/copper/end-ticket.png",
+    "slatePng": "records/original/slate/end-ticket.png",
+    "pixelArraysDeepEqual": true,
+    "pngBytesIdentical": true,
+    "copperPngSha256": "f6f4e6687859e3580c99bb0cbfda958b0f7f2ec6109187b79fff534f912dae4e",
+    "slatePngSha256": "f6f4e6687859e3580c99bb0cbfda958b0f7f2ec6109187b79fff534f912dae4e",
+    "ticketEncodes": [
+      "origin cell at (start.x+1, 5-start.y) = (3,4) colour #65b8ae",
+      "landing cell at (point.x+1, 5-point.y): Copper/Slate both (7,2) colour #fce7a1",
+      "pad-count cells y=6, x=1..count colour #db8453 (both count=1 -> one pad cell at (1,6))",
+      "time-stamp cells y=7, x=1..tick/48 colour #b5bbd9 (both tick=48 -> one stamp at (1,7))"
+    ],
+    "ticketDoesNotProvide": [
+      "原触时：触点的原始钟格 tick（Copper 36 / Slate 12）",
+      "垫号：具体轨垫身份 E / W（终照只有垫数格子）",
+      "原触位：触点坐标（Copper (8,2.5) / Slate (0,1.5)）",
+      "来向速度：触前 (inVx,inVy)（Copper 8:2 / Slate -8:2）",
+      "去向速度：触后 (vx,vy)（Copper -8:2 / Slate 8:2）",
+      "角上同刻多边的分组关系（Ash 的 E+N 只会表现为两个垫格）"
+    ],
+    "perTouchLedger": {
+      "copperCsv": "records/original/copper/contacts.csv",
+      "slateCsv": "records/original/slate/contacts.csv",
+      "copperRows": [
+        {
+          "contactNo": 1,
+          "tick": 36,
+          "beat": 0.75,
+          "pads": [
+            "E"
+          ],
+          "pad": "E",
+          "x": 8,
+          "y": 2.5,
+          "incoming": {
+            "vx": 8,
+            "vy": 2
+          },
+          "outgoing": {
+            "vx": -8,
+            "vy": 2
+          }
+        }
+      ],
+      "slateRows": [
+        {
+          "contactNo": 1,
+          "tick": 12,
+          "beat": 0.25,
+          "pads": [
+            "W"
+          ],
+          "pad": "W",
+          "x": 0,
+          "y": 1.5,
+          "incoming": {
+            "vx": -8,
+            "vy": 2
+          },
+          "outgoing": {
+            "vx": 8,
+            "vy": 2
+          }
+        }
+      ]
+    },
+    "rule": "No serve code or pad identity was baked into either old ticket; the photos stay the original identical end tickets and the differences live only in the separate per-touch original accounts."
+  }
+}

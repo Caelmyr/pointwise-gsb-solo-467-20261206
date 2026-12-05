@@ -1,0 +1,169 @@
+{
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "issuedRoutes": [
+    {
+      "routeId": "hs-rush-n",
+      "sheetLine": "交接路 A",
+      "priority": "speed",
+      "priorityCn": "赶交优先（更快）",
+      "title": "一拍北垫单触快路",
+      "note": null,
+      "lineage": null,
+      "code": {
+        "vx": 4,
+        "vy": 4,
+        "end": 48
+      },
+      "metrics": {
+        "endTick": 48,
+        "endBeat": 1,
+        "eighthSteps": 8,
+        "padCount": 1,
+        "contactMoments": 1,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": 4,
+          "vy": -4
+        }
+      },
+      "start": {
+        "x": 2,
+        "y": 1
+      },
+      "dock": {
+        "x": 6,
+        "y": 3
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 36,
+          "beat": 0.75,
+          "clockCell": 36,
+          "pads": [
+            "N"
+          ],
+          "padDetails": [
+            {
+              "pad": "N",
+              "padNo": "N-04",
+              "side": "north",
+              "cn": "北轨垫（上）",
+              "axis": "y",
+              "edge": 4
+            }
+          ],
+          "x": 5,
+          "y": 4,
+          "incoming": {
+            "vx": 4,
+            "vy": 4
+          },
+          "outgoing": {
+            "vx": 4,
+            "vy": -4
+          }
+        }
+      ],
+      "checks": [
+        {
+          "key": "beats",
+          "label": "完跑不超过两拍",
+          "ok": true,
+          "detail": "原钟 48 格 = 1 拍（上限 96 格 / 2 拍）"
+        },
+        {
+          "key": "pads",
+          "label": "实际触垫量最多一",
+          "ok": true,
+          "detail": "在途 1 个触刻、1 个垫次（角上同刻两边计 2；上限 1 垫次）"
+        },
+        {
+          "key": "dock",
+          "label": "末端实到交点 (6,3)",
+          "ok": true,
+          "detail": "末端实位 (6, 3)，末端实向 (4, -4)"
+        },
+        {
+          "key": "clock",
+          "label": "触点落在原钟格（整数 tick）",
+          "ok": true,
+          "detail": "全部触刻为 48 钟格制整数格"
+        }
+      ],
+      "compliant": true,
+      "reasons": []
+    },
+    {
+      "routeId": "hs-soft-direct",
+      "sheetLine": "交接路 B",
+      "priority": "cushion",
+      "priorityCn": "护垫优先（台垫换新，实际少碰）",
+      "title": "两拍原线零触稳路",
+      "note": null,
+      "lineage": null,
+      "code": {
+        "vx": 2,
+        "vy": 1,
+        "end": 96
+      },
+      "metrics": {
+        "endTick": 96,
+        "endBeat": 2,
+        "eighthSteps": 16,
+        "padCount": 0,
+        "contactMoments": 0,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": 2,
+          "vy": 1
+        }
+      },
+      "start": {
+        "x": 2,
+        "y": 1
+      },
+      "dock": {
+        "x": 6,
+        "y": 3
+      },
+      "hits": [],
+      "checks": [
+        {
+          "key": "beats",
+          "label": "完跑不超过两拍",
+          "ok": true,
+          "detail": "原钟 96 格 = 2 拍（上限 96 格 / 2 拍）"
+        },
+        {
+          "key": "pads",
+          "label": "实际触垫量最多一",
+          "ok": true,
+          "detail": "在途 0 个触刻、0 个垫次（角上同刻两边计 2；上限 1 垫次）"
+        },
+        {
+          "key": "dock",
+          "label": "末端实到交点 (6,3)",
+          "ok": true,
+          "detail": "末端实位 (6, 3)，末端实向 (2, 1)"
+        },
+        {
+          "key": "clock",
+          "label": "触点落在原钟格（整数 tick）",
+          "ok": true,
+          "detail": "全部触刻为 48 钟格制整数格"
+        }
+      ],
+      "compliant": true,
+      "reasons": []
+    }
+  ]
+}

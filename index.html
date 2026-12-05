@@ -35,10 +35,58 @@
     <section class="log" aria-labelledby="log-title">
       <h2 id="log-title">Cushion log</h2>
       <p id="empty-ledger">No cushion contacts.</p><ol id="ledger" aria-label="Actual contacts"></ol>
+      <div id="touch-detail" class="touch-detail" hidden aria-live="polite"></div>
       <div class="row downloads"><button id="png">Ticket PNG</button><button id="csv">Contact CSV</button></div>
     </section>
   </aside>
 </div>
+<section class="handover-board" aria-labelledby="ho-title">
+  <div class="handover-head">
+    <div>
+      <h2 id="ho-title">发球交接单 · Serve Handover</h2>
+      <p class="ho-sub">同一入口真实比选并下发两条合规路；点上方原台轨迹里的触条或触圆点，可查原触时、垫号、原触位与来去各向。</p>
+    </div>
+    <div class="row ho-replay">
+      <button type="button" id="ho-open-copper" class="ghost">回放 Copper 原件</button>
+      <button type="button" id="ho-open-slate" class="ghost">回放 Slate 原件</button>
+      <button type="button" id="ho-open-ash" class="ghost">Ash 角试</button>
+      <button type="button" id="ho-open-ivory" class="ghost">Ivory 两拍</button>
+    </div>
+  </div>
+  <div class="ho-routes" id="ho-routes" aria-live="polite"></div>
+  <div class="ho-grid">
+    <section class="ho-card" aria-labelledby="ho-ash-title">
+      <h3 id="ho-ash-title">Ash 角试单 · 角上两轴是否真的都翻</h3>
+      <div id="ho-ash-body"></div>
+      <div class="row"><button type="button" id="ho-ash-check">运行角点存接校验（存→开→比）</button></div>
+      <p id="ho-ash-proof" class="ho-proof" role="status"></p>
+    </section>
+    <section class="ho-card" aria-labelledby="ho-adopt-title">
+      <h3 id="ho-adopt-title">本班优先项与下发回执</h3>
+      <p class="ho-note">先在上方两张路卡中选本班优先口径，再下发密封回执。回执独立存档；之后重设原台其他发码，已采纳记录与本班结论不变。</p>
+      <div id="ho-adopt-current"></div>
+      <div class="row">
+        <button type="button" id="ho-issue" class="launch">下发所选路线回执</button>
+        <label for="ho-receipt-open" class="file">核验回执<input type="file" id="ho-receipt-open" accept=".json,application/json"></label>
+      </div>
+      <p id="ho-adopt-msg" class="ho-proof" role="status"></p>
+    </section>
+  </div>
+  <section class="ho-card" aria-labelledby="ho-trials-title">
+    <h3 id="ho-trials-title">实际试跑台账（含不合规路及原因；含钟格对齐穷举搜索）</h3>
+    <div class="table-wrap">
+      <table id="ho-trials">
+        <thead><tr><th>路线</th><th>发码 (vx,vy,end)</th><th>原钟/拍</th><th>触垫</th><th>末端实位·实向</th><th>判定与原因</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+  <section class="ho-card groove-board" aria-labelledby="groove-title">
+    <h3 id="groove-title">远导槽接台 · 三张接卡连续走查</h3>
+    <p id="groove-witness" class="ho-note"></p>
+    <div class="groove-cards" id="groove-cards"></div>
+  </section>
+</section>
 <p id="message" role="status"></p>
 <canvas id="native" width="12" height="8" hidden></canvas>
 </main>

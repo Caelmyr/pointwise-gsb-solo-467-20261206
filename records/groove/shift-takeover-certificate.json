@@ -1,0 +1,164 @@
+{
+  "certificateId": "CR-SHIFT-TAKEOVER-467-1",
+  "title": "Cushion Run 接班证：轨垫台原档 ↔ 远导槽另台实读",
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "upstreamOriginalPiece": {
+    "code": "copper",
+    "runArchive": {
+      "path": "records/original/copper/run.json",
+      "sha256": "3e7b871b675396ce9ab2da7462a5bbdfd8b620318491b9ff06ab928c57c7bb37",
+      "version": "cushion-run-v1"
+    },
+    "contactLedger": {
+      "path": "records/original/copper/contacts.csv",
+      "sha256": "ea4daffecd2e276ba8e7d7eb2c37e9c4fcd6595de0dddf4973ac79983b6bd0a8"
+    },
+    "oldTicket": {
+      "path": "records/original/copper/end-ticket.png",
+      "sha256": "f6f4e6687859e3580c99bb0cbfda958b0f7f2ec6109187b79fff534f912dae4e"
+    },
+    "arrivalWitness": {
+      "witnessId": "copper-arrival-witness",
+      "sourceCode": "copper",
+      "sourceArtifact": "records/original/copper/run.json",
+      "contactCsv": "records/original/copper/contacts.csv",
+      "originalTick": 48,
+      "beat": 1,
+      "intersection": {
+        "x": 6,
+        "y": 3
+      },
+      "velocity": {
+        "vx": -8,
+        "vy": 2
+      },
+      "upstreamContact": {
+        "tick": 36,
+        "pad": "E",
+        "x": 8,
+        "y": 2.5,
+        "incoming": {
+          "vx": 8,
+          "vy": 2
+        },
+        "outgoing": {
+          "vx": -8,
+          "vy": 2
+        }
+      },
+      "artifactSha256": "3e7b871b675396ce9ab2da7462a5bbdfd8b620318491b9ff06ab928c57c7bb37"
+    },
+    "staysIdenticalAcrossAllThreeCards": true
+  },
+  "otherTableGrooveReads": [
+    {
+      "cardId": "G1-READ-HIGH",
+      "title": "接卡一 · 真实读高",
+      "record": "records/groove/card-high-read.json",
+      "recordSha256": "91559cca2da247184e51258e343c5c11ab4e93fe9eddc6611fbc738f67852a2d",
+      "decision": "pass",
+      "decisionLabel": "放行",
+      "middleReadOffset": "3/4",
+      "worstBias": {
+        "side": "negative",
+        "sideLabel": "负侧最偏：y球 − y槽 为负（球在槽心下方 / 槽读高）",
+        "clearance": "-1/4",
+        "clearanceNumber": -0.25,
+        "t": "1/4",
+        "clockCell": "12",
+        "x": "4",
+        "yBall": "7/2",
+        "yGroove": "15/4",
+        "withinBand": true,
+        "bandMargin": "1/8"
+      },
+      "mergedViolation": null,
+      "calibrationRange": null
+    },
+    {
+      "cardId": "G2-READ-LOW",
+      "title": "接卡二 · 实读低",
+      "record": "records/groove/card-low-read.json",
+      "recordSha256": "c342b0620f3c8d9be3081054514071c6abe3dc0e99716264b623bb933e3d00a4",
+      "decision": "return",
+      "decisionLabel": "退回",
+      "middleReadOffset": "1/4",
+      "worstBias": {
+        "side": "positive",
+        "sideLabel": "正侧最偏：y球 − y槽 为正（球在槽心上方 / 槽读低）",
+        "clearance": "1/4",
+        "clearanceNumber": 0.25,
+        "t": "1/4",
+        "clockCell": "12",
+        "x": "4",
+        "yBall": "7/2",
+        "yGroove": "13/4",
+        "withinBand": false,
+        "bandMargin": "-1/8"
+      },
+      "mergedViolation": {
+        "interval": "t ∈ (1/8, 3/8) 拍；导槽原钟格 6 → 18（自 Copper 完跑 tick 48 的实交点起算；接续上游原钟为 tick 54 → 66）",
+        "entry": {
+          "t": "1/8",
+          "clockCell": "6",
+          "x": "5",
+          "yBall": "13/4"
+        },
+        "exit": {
+          "t": "3/8",
+          "clockCell": "18",
+          "x": "3",
+          "yBall": "15/4"
+        },
+        "deepest": {
+          "t": "1/4",
+          "clockCell": "12",
+          "x": "4",
+          "yBall": "7/2",
+          "yGroove": "13/4",
+          "clearance": "1/4",
+          "note": "中站实读 q=1/4（槽心 y=13/4），球线 y=7/2，有号差 1/4"
+        }
+      },
+      "calibrationRange": null
+    },
+    {
+      "cardId": "G3-MID-UNREAD",
+      "title": "接卡三 · 中站未读",
+      "record": "records/groove/card-mid-unread.json",
+      "recordSha256": "16dd6dbbe874f0cfb8b10842a11c1cec12036755a5fabf99a6b7920cc1e694f6",
+      "decision": "wait-read",
+      "decisionLabel": "等读",
+      "middleReadOffset": null,
+      "worstBias": null,
+      "mergedViolation": null,
+      "calibrationRange": {
+        "middleOffsetMin": "3/8",
+        "middleOffsetMax": "7/8",
+        "middleYMin": "27/8",
+        "middleYMax": "31/8",
+        "derivation": "中站有号差 c(1/4)=1/2-q；两段折线的差均在端点间线性，故全程入带当且仅当 -3/8 <= 1/2-q <= +1/8，即 3/8 <= q <= 7/8（两端等号放行）。"
+      }
+    }
+  ],
+  "linkage": [
+    "远导槽 t=0 钉在 Copper 完跑原件的实交点 (6,3)；速度 (-8,+2) 由该 run.json 经原档续作管线读出，三张接卡引用同一 witnessId 与同一 sha256。",
+    "真实读高 q=3/4：全程 c∈[-1/4,0]，在 [-3/8,+1/8] 内 → 放行。",
+    "实读低 q=1/4：c 在 t∈(1/8,3/8) 越 +1/8，等号交点 (t=1/8,x=5,y球=13/4) 与 (t=3/8,x=3,y球=15/4)，最深 +1/4 @t=1/4,x=4 → 退回。",
+    "中站未读：不补值，等读；中站 q 的待校测接受范围 [3/8,7/8]（槽心绝对 y [27/8,31/8]），越界判定范围随证移交。",
+    "交接单两条合规路见 records/handover/handover-sheet.json 与根目录 HANDOVER.md；操作员在 index.html 同一入口采纳并密封回执。"
+  ],
+  "cushionTableIndependentContinuation": {
+    "archiveVersion": "cushion-run-v1",
+    "resumeEntry": "src/archive.mjs resume()",
+    "verifiedProofs": [
+      "records/original/slate/save-resume-proof-slate-halfbeat.json",
+      "records/original/copper/save-resume-proof-copper-at-e36-contact.json",
+      "records/original/ash/save-resume-proof-ash-corner-contact.json",
+      "records/original/ash/save-resume-proof-ash-one-cell-before-corner.json",
+      "records/handover/halfbeat-resume-proof.json",
+      "records/handover/immutability-check.json"
+    ],
+    "statement": "轨垫台的原终照、逐触 CSV 与 v1 存档不依赖远导槽或另台读数；任何时候都可从原档独立打开、步进并完跑。"
+  }
+}

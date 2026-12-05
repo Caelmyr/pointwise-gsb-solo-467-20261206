@@ -1,0 +1,62 @@
+{
+  "kind": "cushion-handover-adoption-v1",
+  "sheetId": "CR-HANDOVER-467-1",
+  "adoptedAt": "2026-12-05T22:55:28.484Z",
+  "operator": "shift-operator-walkthrough",
+  "priorityChoice": "cushion",
+  "adoptedRoute": {
+    "routeId": "hs-soft-direct",
+    "sheetLine": "交接路 B",
+    "title": "两拍原线零触稳路",
+    "priority": "cushion",
+    "priorityCn": "护垫优先（台垫换新，实际少碰）",
+    "code": {
+      "vx": 2,
+      "vy": 1,
+      "end": 96
+    },
+    "delivered": true,
+    "originalClock": {
+      "tick": 96,
+      "beats": 2,
+      "clockCells": 96
+    },
+    "inTransit": {
+      "padCount": 0,
+      "contactMoments": 0,
+      "hits": []
+    },
+    "endRealDirection": {
+      "vx": 2,
+      "vy": 1
+    },
+    "endPosition": {
+      "x": 6,
+      "y": 3
+    }
+  },
+  "issuedPair": [
+    {
+      "routeId": "hs-rush-n",
+      "originalClock": 48,
+      "padCount": 1,
+      "endDirection": {
+        "vx": 4,
+        "vy": -4
+      },
+      "compliant": true
+    },
+    {
+      "routeId": "hs-soft-direct",
+      "originalClock": 96,
+      "padCount": 0,
+      "endDirection": {
+        "vx": 2,
+        "vy": 1
+      },
+      "compliant": true
+    }
+  ],
+  "resetIndependence": "The receipt is a standalone sealed record; resetting the original table launcher or selecting other serve codes never rewrites it.",
+  "receiptSha256": "ff3d109af565aa8dcc90470a898ca555f03e0e40345c94a70f2b99f5dc7c4894"
+}

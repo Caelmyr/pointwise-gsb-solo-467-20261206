@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "action": "出箱后重设其他发码（copper/slate/ivory/ash 均重新 setup，并实跑 Slate）",
+  "resets": [
+    {
+      "selectedAfterBox": "copper",
+      "freshMode": "ready",
+      "freshTick": 0
+    },
+    {
+      "selectedAfterBox": "slate",
+      "freshMode": "ready",
+      "freshTick": 0
+    },
+    {
+      "selectedAfterBox": "ivory",
+      "freshMode": "ready",
+      "freshTick": 0
+    },
+    {
+      "selectedAfterBox": "ash",
+      "freshMode": "ready",
+      "freshTick": 0
+    }
+  ],
+  "copperArchiveSha256Unchanged": true,
+  "copperArchiveStillResumesToSameWitness": true,
+  "adoptedSpeedReceiptHashStillVerifies": true,
+  "adoptedCushionReceiptHashStillVerifies": true,
+  "conclusion": "已采纳的真实记录（原件存档 + 密封回执）与本班结论不随原台发码重设而改变；原轨垫台可从 cushion-run-v1 原档独立续作。"
+}

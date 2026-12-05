@@ -1,0 +1,1339 @@
+{
+  "sheetId": "CR-HANDOVER-467-1",
+  "title": "Cushion Run 发球交接单（本班）",
+  "generatedAt": "2026-12-05T22:55:28.484Z",
+  "origin": {
+    "x": 2,
+    "y": 1,
+    "coordinate": "左下角原点，台面宽 8 高 4"
+  },
+  "handoverPoint": {
+    "x": 6,
+    "y": 3,
+    "name": "实交点 / dock"
+  },
+  "clock": {
+    "cellsPerBeat": 48,
+    "stepQuantumCells": 6,
+    "stepBeat": "1/8"
+  },
+  "constraints": {
+    "maxEndBeats": 2,
+    "maxEndClockCells": 96,
+    "maxPadIncidences": 1,
+    "inclusiveEquality": false
+  },
+  "issuedRoutes": [
+    {
+      "routeId": "hs-rush-n",
+      "sheetLine": "交接路 A",
+      "priority": "speed",
+      "priorityCn": "赶交优先（更快）",
+      "title": "一拍北垫单触快路",
+      "note": null,
+      "lineage": null,
+      "code": {
+        "vx": 4,
+        "vy": 4,
+        "end": 48
+      },
+      "metrics": {
+        "endTick": 48,
+        "endBeat": 1,
+        "eighthSteps": 8,
+        "padCount": 1,
+        "contactMoments": 1,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": 4,
+          "vy": -4
+        }
+      },
+      "start": {
+        "x": 2,
+        "y": 1
+      },
+      "dock": {
+        "x": 6,
+        "y": 3
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 36,
+          "beat": 0.75,
+          "clockCell": 36,
+          "pads": [
+            "N"
+          ],
+          "padDetails": [
+            {
+              "pad": "N",
+              "padNo": "N-04",
+              "side": "north",
+              "cn": "北轨垫（上）",
+              "axis": "y",
+              "edge": 4
+            }
+          ],
+          "x": 5,
+          "y": 4,
+          "incoming": {
+            "vx": 4,
+            "vy": 4
+          },
+          "outgoing": {
+            "vx": 4,
+            "vy": -4
+          }
+        }
+      ],
+      "checks": [
+        {
+          "key": "beats",
+          "label": "完跑不超过两拍",
+          "ok": true,
+          "detail": "原钟 48 格 = 1 拍（上限 96 格 / 2 拍）"
+        },
+        {
+          "key": "pads",
+          "label": "实际触垫量最多一",
+          "ok": true,
+          "detail": "在途 1 个触刻、1 个垫次（角上同刻两边计 2；上限 1 垫次）"
+        },
+        {
+          "key": "dock",
+          "label": "末端实到交点 (6,3)",
+          "ok": true,
+          "detail": "末端实位 (6, 3)，末端实向 (4, -4)"
+        },
+        {
+          "key": "clock",
+          "label": "触点落在原钟格（整数 tick）",
+          "ok": true,
+          "detail": "全部触刻为 48 钟格制整数格"
+        }
+      ],
+      "compliant": true,
+      "reasons": []
+    },
+    {
+      "routeId": "hs-soft-direct",
+      "sheetLine": "交接路 B",
+      "priority": "cushion",
+      "priorityCn": "护垫优先（台垫换新，实际少碰）",
+      "title": "两拍原线零触稳路",
+      "note": null,
+      "lineage": null,
+      "code": {
+        "vx": 2,
+        "vy": 1,
+        "end": 96
+      },
+      "metrics": {
+        "endTick": 96,
+        "endBeat": 2,
+        "eighthSteps": 16,
+        "padCount": 0,
+        "contactMoments": 0,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": 2,
+          "vy": 1
+        }
+      },
+      "start": {
+        "x": 2,
+        "y": 1
+      },
+      "dock": {
+        "x": 6,
+        "y": 3
+      },
+      "hits": [],
+      "checks": [
+        {
+          "key": "beats",
+          "label": "完跑不超过两拍",
+          "ok": true,
+          "detail": "原钟 96 格 = 2 拍（上限 96 格 / 2 拍）"
+        },
+        {
+          "key": "pads",
+          "label": "实际触垫量最多一",
+          "ok": true,
+          "detail": "在途 0 个触刻、0 个垫次（角上同刻两边计 2；上限 1 垫次）"
+        },
+        {
+          "key": "dock",
+          "label": "末端实到交点 (6,3)",
+          "ok": true,
+          "detail": "末端实位 (6, 3)，末端实向 (2, 1)"
+        },
+        {
+          "key": "clock",
+          "label": "触点落在原钟格（整数 tick）",
+          "ok": true,
+          "detail": "全部触刻为 48 钟格制整数格"
+        }
+      ],
+      "compliant": true,
+      "reasons": []
+    }
+  ],
+  "operatorChoice": {
+    "rule": "操作员在同一入口 index.html 的“发球交接单”区选择本班优先项并下发回执；两条路均已真实跑过且合规。",
+    "options": [
+      {
+        "routeId": "hs-rush-n",
+        "priority": "speed",
+        "priorityCn": "赶交优先（更快）",
+        "title": "一拍北垫单触快路"
+      },
+      {
+        "routeId": "hs-soft-direct",
+        "priority": "cushion",
+        "priorityCn": "护垫优先（台垫换新，实际少碰）",
+        "title": "两拍原线零触稳路"
+      }
+    ],
+    "selected": null
+  },
+  "triedRoutes": [
+    {
+      "routeId": "hs-direct-1beat-zero",
+      "title": "一拍零触直走（搜索备选）",
+      "note": "搜索发现的合规备选：与快路同拍但零触；本班两条下发路按两个优先口径各发一条，此路留作同入口比选台账。",
+      "lineage": null,
+      "code": {
+        "vx": 4,
+        "vy": 2,
+        "end": 48
+      },
+      "compliant": true,
+      "reasons": [],
+      "metrics": {
+        "endTick": 48,
+        "endBeat": 1,
+        "eighthSteps": 8,
+        "padCount": 0,
+        "contactMoments": 0,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": 4,
+          "vy": 2
+        }
+      },
+      "hits": []
+    },
+    {
+      "routeId": "hs-rush-e-copper-line",
+      "title": "一拍东垫单触（Copper 同几何的交接编码）",
+      "note": "与原班 Copper 完跑同几何；Copper 原件是远导槽的唯一上游见证，不在此重复充当导槽输入。",
+      "lineage": "copper",
+      "code": {
+        "vx": 8,
+        "vy": 2,
+        "end": 48
+      },
+      "compliant": true,
+      "reasons": [],
+      "metrics": {
+        "endTick": 48,
+        "endBeat": 1,
+        "eighthSteps": 8,
+        "padCount": 1,
+        "contactMoments": 1,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": -8,
+          "vy": 2
+        }
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 36,
+          "beat": 0.75,
+          "clockCell": 36,
+          "pads": [
+            "E"
+          ],
+          "padDetails": [
+            {
+              "pad": "E",
+              "padNo": "E-03",
+              "side": "east",
+              "cn": "东轨垫（右）",
+              "axis": "x",
+              "edge": 8
+            }
+          ],
+          "x": 8,
+          "y": 2.5,
+          "incoming": {
+            "vx": 8,
+            "vy": 2
+          },
+          "outgoing": {
+            "vx": -8,
+            "vy": 2
+          }
+        }
+      ]
+    },
+    {
+      "routeId": "hs-rush-w-slate-line",
+      "title": "一拍西垫单触（Slate 同几何的交接编码）",
+      "note": "与原班 Slate 完跑同几何，旧终照与 Copper 完全相同但逐触账不同。",
+      "lineage": "slate",
+      "code": {
+        "vx": -8,
+        "vy": 2,
+        "end": 48
+      },
+      "compliant": true,
+      "reasons": [],
+      "metrics": {
+        "endTick": 48,
+        "endBeat": 1,
+        "eighthSteps": 8,
+        "padCount": 1,
+        "contactMoments": 1,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": 8,
+          "vy": 2
+        }
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 12,
+          "beat": 0.25,
+          "clockCell": 12,
+          "pads": [
+            "W"
+          ],
+          "padDetails": [
+            {
+              "pad": "W",
+              "padNo": "W-01",
+              "side": "west",
+              "cn": "西轨垫（左）",
+              "axis": "x",
+              "edge": 0
+            }
+          ],
+          "x": 0,
+          "y": 1.5,
+          "incoming": {
+            "vx": -8,
+            "vy": 2
+          },
+          "outgoing": {
+            "vx": 8,
+            "vy": 2
+          }
+        }
+      ]
+    },
+    {
+      "routeId": "hs-south-single",
+      "title": "一拍南垫单触",
+      "note": "tick 12 触 S (3,0)，单轴翻转，合规。",
+      "lineage": null,
+      "code": {
+        "vx": 4,
+        "vy": -4,
+        "end": 48
+      },
+      "compliant": true,
+      "reasons": [],
+      "metrics": {
+        "endTick": 48,
+        "endBeat": 1,
+        "eighthSteps": 8,
+        "padCount": 1,
+        "contactMoments": 1,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": 4,
+          "vy": 4
+        }
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 12,
+          "beat": 0.25,
+          "clockCell": 12,
+          "pads": [
+            "S"
+          ],
+          "padDetails": [
+            {
+              "pad": "S",
+              "padNo": "S-02",
+              "side": "south",
+              "cn": "南轨垫（下）",
+              "axis": "y",
+              "edge": 0
+            }
+          ],
+          "x": 3,
+          "y": 0,
+          "incoming": {
+            "vx": 4,
+            "vy": -4
+          },
+          "outgoing": {
+            "vx": 4,
+            "vy": 4
+          }
+        }
+      ]
+    },
+    {
+      "routeId": "hs-2beat-east",
+      "title": "两拍东垫单触",
+      "note": "tick 72 触 E (8,2.5)，合规。",
+      "lineage": null,
+      "code": {
+        "vx": 4,
+        "vy": 1,
+        "end": 96
+      },
+      "compliant": true,
+      "reasons": [],
+      "metrics": {
+        "endTick": 96,
+        "endBeat": 2,
+        "eighthSteps": 16,
+        "padCount": 1,
+        "contactMoments": 1,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": -4,
+          "vy": 1
+        }
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 72,
+          "beat": 1.5,
+          "clockCell": 72,
+          "pads": [
+            "E"
+          ],
+          "padDetails": [
+            {
+              "pad": "E",
+              "padNo": "E-03",
+              "side": "east",
+              "cn": "东轨垫（右）",
+              "axis": "x",
+              "edge": 8
+            }
+          ],
+          "x": 8,
+          "y": 2.5,
+          "incoming": {
+            "vx": 4,
+            "vy": 1
+          },
+          "outgoing": {
+            "vx": -4,
+            "vy": 1
+          }
+        }
+      ]
+    },
+    {
+      "routeId": "hs-2beat-west",
+      "title": "两拍西垫单触",
+      "note": "tick 24 触 W (0,1.5)，合规。",
+      "lineage": null,
+      "code": {
+        "vx": -4,
+        "vy": 1,
+        "end": 96
+      },
+      "compliant": true,
+      "reasons": [],
+      "metrics": {
+        "endTick": 96,
+        "endBeat": 2,
+        "eighthSteps": 16,
+        "padCount": 1,
+        "contactMoments": 1,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": 4,
+          "vy": 1
+        }
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 24,
+          "beat": 0.5,
+          "clockCell": 24,
+          "pads": [
+            "W"
+          ],
+          "padDetails": [
+            {
+              "pad": "W",
+              "padNo": "W-01",
+              "side": "west",
+              "cn": "西轨垫（左）",
+              "axis": "x",
+              "edge": 0
+            }
+          ],
+          "x": 0,
+          "y": 1.5,
+          "incoming": {
+            "vx": -4,
+            "vy": 1
+          },
+          "outgoing": {
+            "vx": 4,
+            "vy": 1
+          }
+        }
+      ]
+    },
+    {
+      "routeId": "hs-2beat-north",
+      "title": "两拍北垫单触",
+      "note": "tick 72 触 N (5,4)，合规。",
+      "lineage": null,
+      "code": {
+        "vx": 2,
+        "vy": 2,
+        "end": 96
+      },
+      "compliant": true,
+      "reasons": [],
+      "metrics": {
+        "endTick": 96,
+        "endBeat": 2,
+        "eighthSteps": 16,
+        "padCount": 1,
+        "contactMoments": 1,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": 2,
+          "vy": -2
+        }
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 72,
+          "beat": 1.5,
+          "clockCell": 72,
+          "pads": [
+            "N"
+          ],
+          "padDetails": [
+            {
+              "pad": "N",
+              "padNo": "N-04",
+              "side": "north",
+              "cn": "北轨垫（上）",
+              "axis": "y",
+              "edge": 4
+            }
+          ],
+          "x": 5,
+          "y": 4,
+          "incoming": {
+            "vx": 2,
+            "vy": 2
+          },
+          "outgoing": {
+            "vx": 2,
+            "vy": -2
+          }
+        }
+      ]
+    },
+    {
+      "routeId": "hs-2beat-south",
+      "title": "两拍南垫单触",
+      "note": "tick 24 触 S (3,0)，合规。",
+      "lineage": null,
+      "code": {
+        "vx": 2,
+        "vy": -2,
+        "end": 96
+      },
+      "compliant": true,
+      "reasons": [],
+      "metrics": {
+        "endTick": 96,
+        "endBeat": 2,
+        "eighthSteps": 16,
+        "padCount": 1,
+        "contactMoments": 1,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": 2,
+          "vy": 2
+        }
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 24,
+          "beat": 0.5,
+          "clockCell": 24,
+          "pads": [
+            "S"
+          ],
+          "padDetails": [
+            {
+              "pad": "S",
+              "padNo": "S-02",
+              "side": "south",
+              "cn": "南轨垫（下）",
+              "axis": "y",
+              "edge": 0
+            }
+          ],
+          "x": 3,
+          "y": 0,
+          "incoming": {
+            "vx": 2,
+            "vy": -2
+          },
+          "outgoing": {
+            "vx": 2,
+            "vy": 2
+          }
+        }
+      ]
+    },
+    {
+      "routeId": "trial-ash-corner",
+      "title": "Ash 角试（角上双轴）",
+      "note": "当前 Ash 角试单：tick 48 同时触 E+N 两角边，垫次=2，超过“最多一”；且终位 (8,4) 不是 (6,3)。保留为角核验原件，不作下发路。",
+      "lineage": null,
+      "code": {
+        "vx": 6,
+        "vy": 3,
+        "end": 48
+      },
+      "compliant": false,
+      "reasons": [
+        "实际触垫量最多一：在途 1 个触刻、2 个垫次（角上同刻两边计 2；上限 1 垫次）",
+        "末端实到交点 (6,3)：末端实位 (8, 4)，末端实向 (-6, -3)"
+      ],
+      "metrics": {
+        "endTick": 48,
+        "endBeat": 1,
+        "eighthSteps": 8,
+        "padCount": 2,
+        "contactMoments": 1,
+        "cornerMoments": 1,
+        "endPosition": {
+          "x": 8,
+          "y": 4
+        },
+        "endDirection": {
+          "vx": -6,
+          "vy": -3
+        }
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 48,
+          "beat": 1,
+          "clockCell": 48,
+          "pads": [
+            "E",
+            "N"
+          ],
+          "padDetails": [
+            {
+              "pad": "E",
+              "padNo": "E-03",
+              "side": "east",
+              "cn": "东轨垫（右）",
+              "axis": "x",
+              "edge": 8
+            },
+            {
+              "pad": "N",
+              "padNo": "N-04",
+              "side": "north",
+              "cn": "北轨垫（上）",
+              "axis": "y",
+              "edge": 4
+            }
+          ],
+          "x": 8,
+          "y": 4,
+          "incoming": {
+            "vx": 6,
+            "vy": 3
+          },
+          "outgoing": {
+            "vx": -6,
+            "vy": -3
+          }
+        }
+      ]
+    },
+    {
+      "routeId": "trial-corner-en",
+      "title": "试路：tick36 东北角 E+N",
+      "note": "虽在 tick48 回到 (6,3)，但 tick36 同一时刻两条边都触，垫次=2，违反触垫量上限。",
+      "lineage": null,
+      "code": {
+        "vx": 8,
+        "vy": 4,
+        "end": 48
+      },
+      "compliant": false,
+      "reasons": [
+        "实际触垫量最多一：在途 1 个触刻、2 个垫次（角上同刻两边计 2；上限 1 垫次）"
+      ],
+      "metrics": {
+        "endTick": 48,
+        "endBeat": 1,
+        "eighthSteps": 8,
+        "padCount": 2,
+        "contactMoments": 1,
+        "cornerMoments": 1,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": -8,
+          "vy": -4
+        }
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 36,
+          "beat": 0.75,
+          "clockCell": 36,
+          "pads": [
+            "E",
+            "N"
+          ],
+          "padDetails": [
+            {
+              "pad": "E",
+              "padNo": "E-03",
+              "side": "east",
+              "cn": "东轨垫（右）",
+              "axis": "x",
+              "edge": 8
+            },
+            {
+              "pad": "N",
+              "padNo": "N-04",
+              "side": "north",
+              "cn": "北轨垫（上）",
+              "axis": "y",
+              "edge": 4
+            }
+          ],
+          "x": 8,
+          "y": 4,
+          "incoming": {
+            "vx": 8,
+            "vy": 4
+          },
+          "outgoing": {
+            "vx": -8,
+            "vy": -4
+          }
+        }
+      ]
+    },
+    {
+      "routeId": "trial-two-separate",
+      "title": "试路：两次独立触垫",
+      "note": "tick12 触 S (4,0)、tick36 触 E (8,2)，两个触刻共 2 垫次，违反上限。",
+      "lineage": null,
+      "code": {
+        "vx": 8,
+        "vy": -4,
+        "end": 48
+      },
+      "compliant": false,
+      "reasons": [
+        "实际触垫量最多一：在途 2 个触刻、2 个垫次（角上同刻两边计 2；上限 1 垫次）"
+      ],
+      "metrics": {
+        "endTick": 48,
+        "endBeat": 1,
+        "eighthSteps": 8,
+        "padCount": 2,
+        "contactMoments": 2,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 6,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": -8,
+          "vy": 4
+        }
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 12,
+          "beat": 0.25,
+          "clockCell": 12,
+          "pads": [
+            "S"
+          ],
+          "padDetails": [
+            {
+              "pad": "S",
+              "padNo": "S-02",
+              "side": "south",
+              "cn": "南轨垫（下）",
+              "axis": "y",
+              "edge": 0
+            }
+          ],
+          "x": 4,
+          "y": 0,
+          "incoming": {
+            "vx": 8,
+            "vy": -4
+          },
+          "outgoing": {
+            "vx": 8,
+            "vy": 4
+          }
+        },
+        {
+          "contactNo": 2,
+          "tick": 36,
+          "beat": 0.75,
+          "clockCell": 36,
+          "pads": [
+            "E"
+          ],
+          "padDetails": [
+            {
+              "pad": "E",
+              "padNo": "E-03",
+              "side": "east",
+              "cn": "东轨垫（右）",
+              "axis": "x",
+              "edge": 8
+            }
+          ],
+          "x": 8,
+          "y": 2,
+          "incoming": {
+            "vx": 8,
+            "vy": 4
+          },
+          "outgoing": {
+            "vx": -8,
+            "vy": 4
+          }
+        }
+      ]
+    },
+    {
+      "routeId": "trial-miss-dock",
+      "title": "试路：零触但未到交点",
+      "note": "全程无触垫，但末端 (5,3) ≠ (6,3)，交接未达成。",
+      "lineage": null,
+      "code": {
+        "vx": 3,
+        "vy": 2,
+        "end": 48
+      },
+      "compliant": false,
+      "reasons": [
+        "末端实到交点 (6,3)：末端实位 (5, 3)，末端实向 (3, 2)"
+      ],
+      "metrics": {
+        "endTick": 48,
+        "endBeat": 1,
+        "eighthSteps": 8,
+        "padCount": 0,
+        "contactMoments": 0,
+        "cornerMoments": 0,
+        "endPosition": {
+          "x": 5,
+          "y": 3
+        },
+        "endDirection": {
+          "vx": 3,
+          "vy": 2
+        }
+      },
+      "hits": []
+    },
+    {
+      "routeId": "trial-over-two-beats",
+      "title": "试路：三拍超限且终在角上",
+      "note": "end=144 格=3 拍，超过最多两拍；tick144 在 (8,4) 角上 E+N 双触，交接失败。",
+      "lineage": null,
+      "code": {
+        "vx": 2,
+        "vy": 1,
+        "end": 144
+      },
+      "compliant": false,
+      "reasons": [
+        "完跑不超过两拍：原钟 144 格 = 3 拍（上限 96 格 / 2 拍）",
+        "实际触垫量最多一：在途 1 个触刻、2 个垫次（角上同刻两边计 2；上限 1 垫次）",
+        "末端实到交点 (6,3)：末端实位 (8, 4)，末端实向 (-2, -1)"
+      ],
+      "metrics": {
+        "endTick": 144,
+        "endBeat": 3,
+        "eighthSteps": 24,
+        "padCount": 2,
+        "contactMoments": 1,
+        "cornerMoments": 1,
+        "endPosition": {
+          "x": 8,
+          "y": 4
+        },
+        "endDirection": {
+          "vx": -2,
+          "vy": -1
+        }
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 144,
+          "beat": 3,
+          "clockCell": 144,
+          "pads": [
+            "E",
+            "N"
+          ],
+          "padDetails": [
+            {
+              "pad": "E",
+              "padNo": "E-03",
+              "side": "east",
+              "cn": "东轨垫（右）",
+              "axis": "x",
+              "edge": 8
+            },
+            {
+              "pad": "N",
+              "padNo": "N-04",
+              "side": "north",
+              "cn": "北轨垫（上）",
+              "axis": "y",
+              "edge": 4
+            }
+          ],
+          "x": 8,
+          "y": 4,
+          "incoming": {
+            "vx": 2,
+            "vy": 1
+          },
+          "outgoing": {
+            "vx": -2,
+            "vy": -1
+          }
+        }
+      ]
+    },
+    {
+      "routeId": "trial-wild-bounce",
+      "title": "试路：高速多次折返",
+      "note": "tick18 角 E+N、tick42 角 W+S，共 4 垫次且末端回到 (2,1)，多重不合规。",
+      "lineage": null,
+      "code": {
+        "vx": 16,
+        "vy": 8,
+        "end": 48
+      },
+      "compliant": false,
+      "reasons": [
+        "实际触垫量最多一：在途 2 个触刻、4 个垫次（角上同刻两边计 2；上限 1 垫次）",
+        "末端实到交点 (6,3)：末端实位 (2, 1)，末端实向 (16, 8)"
+      ],
+      "metrics": {
+        "endTick": 48,
+        "endBeat": 1,
+        "eighthSteps": 8,
+        "padCount": 4,
+        "contactMoments": 2,
+        "cornerMoments": 2,
+        "endPosition": {
+          "x": 2,
+          "y": 1
+        },
+        "endDirection": {
+          "vx": 16,
+          "vy": 8
+        }
+      },
+      "hits": [
+        {
+          "contactNo": 1,
+          "tick": 18,
+          "beat": 0.375,
+          "clockCell": 18,
+          "pads": [
+            "E",
+            "N"
+          ],
+          "padDetails": [
+            {
+              "pad": "E",
+              "padNo": "E-03",
+              "side": "east",
+              "cn": "东轨垫（右）",
+              "axis": "x",
+              "edge": 8
+            },
+            {
+              "pad": "N",
+              "padNo": "N-04",
+              "side": "north",
+              "cn": "北轨垫（上）",
+              "axis": "y",
+              "edge": 4
+            }
+          ],
+          "x": 8,
+          "y": 4,
+          "incoming": {
+            "vx": 16,
+            "vy": 8
+          },
+          "outgoing": {
+            "vx": -16,
+            "vy": -8
+          }
+        },
+        {
+          "contactNo": 2,
+          "tick": 42,
+          "beat": 0.875,
+          "clockCell": 42,
+          "pads": [
+            "W",
+            "S"
+          ],
+          "padDetails": [
+            {
+              "pad": "W",
+              "padNo": "W-01",
+              "side": "west",
+              "cn": "西轨垫（左）",
+              "axis": "x",
+              "edge": 0
+            },
+            {
+              "pad": "S",
+              "padNo": "S-02",
+              "side": "south",
+              "cn": "南轨垫（下）",
+              "axis": "y",
+              "edge": 0
+            }
+          ],
+          "x": 0,
+          "y": 0,
+          "incoming": {
+            "vx": -16,
+            "vy": -8
+          },
+          "outgoing": {
+            "vx": 16,
+            "vy": 8
+          }
+        }
+      ]
+    }
+  ],
+  "exhaustiveClockAlignedSearch": {
+    "domain": "integer vx,vy in [-16,16], end in {48,96}, contact ticks integer",
+    "compliantDeliveredRows": 10,
+    "rows": [
+      {
+        "code": {
+          "vx": -8,
+          "vy": 2,
+          "end": 48
+        },
+        "endBeat": 1,
+        "padCount": 1,
+        "contactMoments": 1,
+        "endDirection": {
+          "vx": 8,
+          "vy": 2
+        },
+        "contacts": [
+          {
+            "tick": 12,
+            "pads": [
+              "W"
+            ],
+            "x": 0,
+            "y": 1.5
+          }
+        ]
+      },
+      {
+        "code": {
+          "vx": 4,
+          "vy": -4,
+          "end": 48
+        },
+        "endBeat": 1,
+        "padCount": 1,
+        "contactMoments": 1,
+        "endDirection": {
+          "vx": 4,
+          "vy": 4
+        },
+        "contacts": [
+          {
+            "tick": 12,
+            "pads": [
+              "S"
+            ],
+            "x": 3,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "code": {
+          "vx": 4,
+          "vy": 2,
+          "end": 48
+        },
+        "endBeat": 1,
+        "padCount": 0,
+        "contactMoments": 0,
+        "endDirection": {
+          "vx": 4,
+          "vy": 2
+        },
+        "contacts": []
+      },
+      {
+        "code": {
+          "vx": 4,
+          "vy": 4,
+          "end": 48
+        },
+        "endBeat": 1,
+        "padCount": 1,
+        "contactMoments": 1,
+        "endDirection": {
+          "vx": 4,
+          "vy": -4
+        },
+        "contacts": [
+          {
+            "tick": 36,
+            "pads": [
+              "N"
+            ],
+            "x": 5,
+            "y": 4
+          }
+        ]
+      },
+      {
+        "code": {
+          "vx": 8,
+          "vy": 2,
+          "end": 48
+        },
+        "endBeat": 1,
+        "padCount": 1,
+        "contactMoments": 1,
+        "endDirection": {
+          "vx": -8,
+          "vy": 2
+        },
+        "contacts": [
+          {
+            "tick": 36,
+            "pads": [
+              "E"
+            ],
+            "x": 8,
+            "y": 2.5
+          }
+        ]
+      },
+      {
+        "code": {
+          "vx": -4,
+          "vy": 1,
+          "end": 96
+        },
+        "endBeat": 2,
+        "padCount": 1,
+        "contactMoments": 1,
+        "endDirection": {
+          "vx": 4,
+          "vy": 1
+        },
+        "contacts": [
+          {
+            "tick": 24,
+            "pads": [
+              "W"
+            ],
+            "x": 0,
+            "y": 1.5
+          }
+        ]
+      },
+      {
+        "code": {
+          "vx": 2,
+          "vy": -2,
+          "end": 96
+        },
+        "endBeat": 2,
+        "padCount": 1,
+        "contactMoments": 1,
+        "endDirection": {
+          "vx": 2,
+          "vy": 2
+        },
+        "contacts": [
+          {
+            "tick": 24,
+            "pads": [
+              "S"
+            ],
+            "x": 3,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "code": {
+          "vx": 2,
+          "vy": 1,
+          "end": 96
+        },
+        "endBeat": 2,
+        "padCount": 0,
+        "contactMoments": 0,
+        "endDirection": {
+          "vx": 2,
+          "vy": 1
+        },
+        "contacts": []
+      },
+      {
+        "code": {
+          "vx": 2,
+          "vy": 2,
+          "end": 96
+        },
+        "endBeat": 2,
+        "padCount": 1,
+        "contactMoments": 1,
+        "endDirection": {
+          "vx": 2,
+          "vy": -2
+        },
+        "contacts": [
+          {
+            "tick": 72,
+            "pads": [
+              "N"
+            ],
+            "x": 5,
+            "y": 4
+          }
+        ]
+      },
+      {
+        "code": {
+          "vx": 4,
+          "vy": 1,
+          "end": 96
+        },
+        "endBeat": 2,
+        "padCount": 1,
+        "contactMoments": 1,
+        "endDirection": {
+          "vx": -4,
+          "vy": 1
+        },
+        "contacts": [
+          {
+            "tick": 72,
+            "pads": [
+              "E"
+            ],
+            "x": 8,
+            "y": 2.5
+          }
+        ]
+      }
+    ]
+  }
+}
